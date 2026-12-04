@@ -181,6 +181,56 @@
       },
       "effetsRetires": [],
       "notes": "v2 demandée par l’utilisateur : audit complet de l’expérience et ajustements pour une version optimale."
+    },
+    {
+      "version": 3,
+      "skill": "v11.2.2",
+      "perimetre": [
+        "accueil"
+      ],
+      "etapes": [
+        {
+          "etape": "refonte de la scène Pièce par pièce (mise en scène, loupe, retourner)",
+          "budget": 40,
+          "debut": "2026-12-04T15:47:00+01:00",
+          "fin": "2026-12-04T15:55:20+01:00"
+        },
+        {
+          "etape": "audit complet et corrections",
+          "budget": 30,
+          "debut": "2026-12-04T15:55:20+01:00",
+          "fin": "2026-12-04T16:19:37+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-04T16:19:37+01:00",
+          "fin": "2026-12-04T16:19:37+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 1,
+      "modules": [],
+      "moment": {
+        "famille": "le geste (recomposition)",
+        "phrase": "Le visiteur voit les pièces du patron en papier kraft se rassembler au défilement puis devenir Sabrina, Ciara et Cuban portées. Il comprend comment une pièce Sliim est construite (col marin et manches bouffantes en coton brodé, volants asymétriques et ceinture tressée, poche au logo et pantalon à cordon). Il peut ensuite l’ajouter au panier (70, 45, 120 €).",
+        "forme": "scène épinglée interactive (loupe sur les détails, pièce à retourner)",
+        "minutes": 11
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "complet puis relance ciblée des mesures de l’accueil (13 tailles)",
+        "echecsPremierPassage": 4,
+        "passes": 2,
+        "minutesDePasses": 35,
+        "relances": 1,
+        "corrections": [
+          "onglets du moment à 44 px sur téléphone",
+          "bulles des détails à 13 px au moins"
+        ]
+      },
+      "effetsRetires": [],
+      "notes": "v3 demandée par l’utilisateur : rendre la scène Pièce par pièce plus fluide, ludique et de haut niveau ; options retenues : mise en scène, loupe et retourner."
     }
   ]
 }

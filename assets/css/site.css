@@ -118,71 +118,104 @@ section { position: relative; }
 .manifeste-etiquette:hover span:not(.etiquette-oeillet) { text-decoration: underline; text-decoration-style: dashed; text-underline-offset: .25em; }
 @media (max-width: 760px) { .manifeste-photo { height: 44svh; } }
 
-/* 3. Le moment « Pièce par pièce » : table de coupe collante, le patron se monte au défilement. */
-.moment { --fond: var(--encre); --texte: var(--ecru); --texte-doux: #CFC6BA; --ligne: #4A433B; background: var(--encre); color: var(--ecru); height: 430svh; }
-.moment-collant { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(20px, 3vw, 48px); align-items: center; padding: clamp(18px, 3vh, 40px) var(--gouttiere); max-width: 1600px; margin-inline: auto; }
-.moment-texte { align-self: center; }
-.moment-titre { font-size: clamp(2rem, min(3.6vw, 6.4vh), 3.8rem); }
+/* 3. Le moment « Pièce par pièce » : table de coupe collante. Le patron se pose, le fil le coud, la pièce portée tombe
+   comme un tissu ; ses détails sont des points posés sur la photo (toucher : loupe), et la pièce se retourne. */
+.moment { --fond: var(--encre); --texte: var(--ecru); --texte-doux: #CFC6BA; --ligne: #4A433B; background: var(--encre); color: var(--ecru); height: 440svh; }
+.moment-collant { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: "tete table" "fiche table"; padding-left: max(var(--gouttiere), calc((100vw - 1560px) / 2)); }
+.moment-tete { grid-area: tete; align-self: end; padding: 24px clamp(24px, 4vw, 72px) 28px 0; }
+.moment-titre { font-size: clamp(2.2rem, min(4.4vw, 7.6vh), 5rem); line-height: 1.02; max-width: 9em; }
 .moment-intro { color: var(--texte-doux); max-width: 26em; }
-.moment-onglets { list-style: none; display: flex; gap: 8px; padding: 0; margin: 18px 0 22px; }
-.moment-onglets li { flex: 1; font-weight: 600; font-size: .9rem; padding-top: 10px; border-top: 3px solid #4A433B; color: #CFC6BA; }
-.moment-onglets li.actif { border-top-color: var(--moutarde); color: var(--ecru); }
+.moment-onglets { display: flex; gap: 8px; margin: 18px 0 0; max-width: 520px; }
+.moment-onglet { flex: 1; min-height: 44px; padding: 10px 0 0; border: 0; border-top: 3px solid #4A433B; background: none; color: #CFC6BA; font-weight: 600; font-size: .95rem; text-align: left; cursor: pointer; }
+.moment-onglet:hover { color: var(--ecru); }
+.moment-onglet.actif { border-top-color: var(--moutarde); color: var(--ecru); }
+.moment-fiche { grid-area: fiche; justify-self: end; align-self: end; position: relative; z-index: 5; width: min(460px, 100%); margin: 0 -72px clamp(24px, 6vh, 64px) 0; padding: 26px 26px 22px; background: var(--ecru); color: var(--encre); border-radius: 4px; box-shadow: 0 24px 50px rgba(0, 0, 0, .45); --texte-doux: #4A433B; }
+.moment-fiche::before { content: ''; position: absolute; top: 12px; left: 50%; width: 10px; height: 10px; margin-left: -5px; border-radius: 50%; box-shadow: inset 0 0 0 2px var(--encre); }
+.moment-fiche :focus-visible { outline-color: var(--encre); }
 .moment-etapes { display: grid; }
 .moment-etape { grid-area: 1 / 1; visibility: hidden; }
 .moment-etape.actif { visibility: visible; animation: etape-arrive .5s var(--courbe); }
 @keyframes etape-arrive { from { transform: translateY(14px); } to { transform: none; } }
-.moment-type { font-weight: 600; color: var(--moutarde); margin-bottom: .3em; }
-.moment-etape h3 { font-size: clamp(2rem, min(3.4vw, 6vh), 3.4rem); display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: .3em; }
+.moment-type { font-weight: 600; color: #7A5A00; margin-bottom: .3em; }
+.moment-etape h3 { font-size: clamp(2rem, min(3.2vw, 5.6vh), 3.2rem); display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: .25em; }
 .moment-prix { font-size: .62em; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .moment-resume { margin-bottom: .5em; }
 .moment-matiere { font-size: .95rem; color: var(--texte-doux); }
 .moment-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin: 0; }
-.moment-table { height: 100%; display: grid; place-items: center; min-height: 0; }
-.moment-planche { position: relative; height: min(100%, 940px); aspect-ratio: 3 / 4; max-width: 100%; background: var(--kraft); border-radius: 6px; isolation: isolate; box-shadow: 0 30px 60px rgba(0, 0, 0, .35); }
-.moment-planche::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background-image: linear-gradient(rgba(26, 23, 20, .09) 1px, transparent 1px), linear-gradient(90deg, rgba(26, 23, 20, .09) 1px, transparent 1px); background-size: 5% 3.75%; }
-.moment-photo { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; clip-path: circle(0% at 50% 50%); }
-.moment-photo .media { height: 100%; aspect-ratio: 2 / 3; background: transparent; }
+.moment-table { grid-area: table; height: 100%; min-height: 0; display: grid; place-items: center end; }
+.moment-planche { position: relative; height: 100%; aspect-ratio: 2 / 3; max-width: 52vw; background: var(--kraft); isolation: isolate; }
+.moment-planche::before { content: ''; position: absolute; inset: 0; z-index: -1; background-image: linear-gradient(rgba(26, 23, 20, .09) 1px, transparent 1px), linear-gradient(90deg, rgba(26, 23, 20, .09) 1px, transparent 1px); background-size: 5% 3.34%; }
+.moment-photo { position: absolute; inset: 0; z-index: 2; clip-path: inset(0 0 100% 0); }
+.moment-flip { position: absolute; inset: 0; transform-style: preserve-3d; transform: perspective(1800px) rotateY(0deg); transition: transform .9s var(--courbe); }
+.moment-flip.retourne { transform: perspective(1800px) rotateY(180deg); }
+.moment-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; overflow: hidden; }
+.moment-face--dos { transform: rotateY(180deg); }
+.moment-face .media { height: 100%; background: transparent; }
+.moment-face--avant img { transform-origin: 50% 50%; }
 .moment-patron { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible; }
 .piece-fond { fill: #E9DCC4; stroke: var(--encre); stroke-width: 1.6; }
 .piece-couture { fill: none; stroke: #8A7350; stroke-width: 1.2; stroke-dasharray: 5 4; }
+.piece-fil { fill: none; stroke: var(--moutarde); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 100; }
 .patron { opacity: 0; }
-.moment-indice { position: absolute; left: 50%; top: 14px; z-index: 3; transform: translateX(-50%); display: inline-flex; align-items: center; gap: .5em; padding: 6px 14px; border-radius: 99px; background: var(--encre); color: var(--ecru); font-weight: 600; font-size: .9rem; white-space: nowrap; }
+.moment-indice { position: absolute; left: 50%; top: 14px; z-index: 4; transform: translateX(-50%); display: inline-flex; align-items: center; gap: .5em; padding: 6px 14px; border-radius: 99px; background: var(--encre); color: var(--ecru); font-weight: 600; font-size: .9rem; white-space: nowrap; }
 .moment-indice span { display: inline-block; animation: indice-saut 1s ease-in-out 3; }
 @keyframes indice-saut { 50% { transform: translateY(4px); } }
 .moment.indice-cache .moment-indice { visibility: hidden; }
-:is(html.secours, html:not(.js)) .moment-indice { display: none; }
 .moment-etiquettes { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
-.moment-etiquette { position: absolute; top: var(--y); max-width: 40%; padding: 6px 11px; background: var(--ecru); color: var(--encre); font-size: .9rem; font-weight: 600; line-height: 1.25; border-radius: 3px; box-shadow: 0 4px 12px rgba(0, 0, 0, .18); visibility: hidden; }
-.moment-etiquette::before { content: ''; position: absolute; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--moutarde); }
-.moment-etiquette--g { left: -14px; }
-.moment-etiquette--g::before { right: -5px; }
-.moment-etiquette--d { right: -14px; text-align: right; }
-.moment-etiquette--d::before { left: -5px; }
+/* La bulle reste dans la planche (et dans la marge prévue par --deborde) : jamais coupée par le bord de l'écran. */
+.moment-etiquettes { --deborde-g: 140px; --deborde-d: 0px; }
+.pastille-pos { position: absolute; top: var(--y); transform: translateY(-50%); display: flex; }
+.pastille-pos--d { left: calc(var(--x) - 11px); right: calc(6px - var(--deborde-d)); justify-content: flex-start; }
+.pastille-pos--g { left: calc(6px - var(--deborde-g)); right: calc(100% - var(--x) - 11px); justify-content: flex-end; }
+.moment-etiquette { pointer-events: auto; max-width: 100%; min-width: 0; display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 0; border: 0; background: none; color: var(--encre); font: inherit; cursor: zoom-in; visibility: hidden; }
+.pastille-pos--g .moment-etiquette { flex-direction: row-reverse; }
+.pastille-point { position: relative; flex: none; width: 22px; height: 22px; border-radius: 50%; background: var(--moutarde); box-shadow: 0 0 0 3px var(--ecru), 0 4px 10px rgba(0, 0, 0, .3); }
+.pastille-point::after { content: ''; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid var(--ecru); opacity: 0; }
+.moment-etiquette.vue .pastille-point::after { animation: pastille-onde 1.6s ease-out .4s 3; }
+@keyframes pastille-onde { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(2.2); opacity: 0; } }
+.pastille-texte { min-width: 0; max-width: 13em; padding: 6px 11px; background: var(--ecru); color: var(--encre); font-size: clamp(.8125rem, 1.65vh, .9rem); font-weight: 600; line-height: 1.25; border-radius: 3px; box-shadow: 0 4px 12px rgba(0, 0, 0, .18); text-align: left; }
+.moment-etiquette:hover .pastille-texte, .moment-etiquette[aria-pressed="true"] .pastille-texte { background: var(--encre); color: var(--ecru); }
 .moment-etiquette.vue { visibility: visible; }
+.moment-planche.loupe .moment-etiquette:not([aria-pressed="true"]), .moment-planche.retournee .moment-etiquette { visibility: hidden; }
+.moment-etiquette[aria-pressed="true"] { cursor: zoom-out; }
+.moment-tourner { position: absolute; left: 50%; bottom: 16px; z-index: 4; transform: translateX(-50%); pointer-events: auto; display: inline-flex; align-items: center; gap: .45em; min-height: 44px; padding: 0 18px; border: 0; border-radius: 99px; background: var(--encre); color: var(--ecru); font-weight: 600; font-size: .95rem; white-space: nowrap; cursor: pointer; visibility: hidden; }
+.moment-tourner.vue { visibility: visible; }
+.moment-tourner:hover { background: #000; }
+.moment-tourner span[aria-hidden] { font-size: 1.2em; }
+@media (max-width: 1100px) and (min-width: 761px) { .moment-fiche { margin-right: -40px; width: min(400px, 100%); } }
 @media (max-width: 760px) {
-  .moment { height: 420svh; }
-  .moment-collant { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 10px; padding: 10px var(--gouttiere) calc(var(--barres-h) + 10px); align-items: stretch; }
-  .moment-table { order: -1; }
-  .moment-planche { height: 100%; max-height: 56svh; }
-  .moment-titre, .moment-intro, .moment-resume, .moment-texte > .surtitre { display: none; }
-  .moment-onglets { margin: 0 0 8px; }
-  .moment-etape h3 { font-size: 1.9rem; margin-bottom: .1em; }
+  .moment { height: 430svh; }
+  .moment-collant { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto minmax(0, 1fr); grid-template-areas: "table" "tete" "fiche"; padding: 8px var(--gouttiere) calc(var(--barres-h) + 8px); align-content: start; }
+  .moment-tete { padding: 10px 0 0; align-self: start; }
+  .moment-table { place-items: center; height: auto; }
+  .moment-planche { height: clamp(220px, calc(100svh - var(--barres-h) - 306px), 58svh); max-width: 100%; }
+  .moment-titre, .moment-intro, .moment-resume, .moment-tete > .surtitre { display: none; }
+  .moment-onglets { margin: 0; }
+  .moment-onglet { font-size: .9rem; min-height: 44px; }
+  .moment-fiche { justify-self: stretch; width: auto; margin: 8px 0 0; padding: 14px 16px 12px; align-self: start; }
+  .moment-fiche::before { display: none; }
+  .moment-etape h3 { font-size: 1.8rem; margin-bottom: .1em; }
   .moment-type { font-size: .9rem; margin-bottom: .1em; }
   .moment-matiere { font-size: .9rem; margin-bottom: .5em; }
-  .moment-etiquette { font-size: .75rem; padding: 4px 7px; }
-  .moment-etiquette--g { left: -6px; } .moment-etiquette--d { right: -6px; }
+  .moment-etiquettes { --deborde-g: 18px; --deborde-d: 18px; }
+  .pastille-texte { font-size: .75rem; padding: 4px 7px; max-width: 9.5em; }
+  .pastille-point { width: 18px; height: 18px; }
+  .moment-tourner { font-size: .85rem; bottom: 10px; }
 }
-@media (max-height: 820px) and (min-width: 761px) { .moment-intro { display: none; } .moment-onglets { margin: 10px 0 14px; } }
-@media (max-height: 500px) and (min-width: 761px) { .moment-titre, .moment-texte > .surtitre, .moment-resume, .moment-onglets { display: none; } .moment-etape h3 { font-size: 1.8rem; } }
-/* Sans JavaScript et en secours : la planche montre Sabrina, les trois fiches se suivent. */
+@media (max-width: 760px) and (max-height: 700px) { .moment-matiere { display: none; } }
+@media (max-height: 820px) and (min-width: 761px) { .moment-intro { display: none; } .moment-onglets { margin-top: 10px; } .moment-fiche { padding: 20px 22px 18px; } .moment-resume { display: none; } }
+@media (max-height: 500px) and (min-width: 761px) { .moment-titre, .moment-tete > .surtitre, .moment-onglets { display: none; } .moment-etape h3 { font-size: 1.6rem; } .moment-fiche { margin-bottom: 12px; padding: 14px 18px; } .moment-matiere { display: none; } }
+/* Sans JavaScript et en secours : la planche montre Sabrina et ses détails, les trois fiches se suivent. */
 :is(html.secours, html:not(.js)) .moment { height: auto; }
-:is(html.secours, html:not(.js)) .moment-collant { position: relative; height: auto; min-height: 100svh; grid-template-rows: auto; }
+:is(html.secours, html:not(.js)) .moment-collant { position: relative; height: auto; min-height: 100svh; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; grid-template-areas: "tete" "table" "fiche"; padding: 40px var(--gouttiere); }
+:is(html.secours, html:not(.js)) .moment-table { place-items: center; }
+:is(html.secours, html:not(.js)) .moment-planche { height: auto; width: min(100%, 460px); max-width: 100%; }
+:is(html.secours, html:not(.js)) .moment-fiche { justify-self: center; margin: 24px 0 0; }
 :is(html.secours, html:not(.js)) .moment-etapes { gap: 28px; }
 :is(html.secours, html:not(.js)) .moment-etape { grid-area: auto; visibility: visible; }
 :is(html.secours, html:not(.js)) .moment-photo[data-photo="0"] { clip-path: none; }
 :is(html.secours, html:not(.js)) .moment-etiquettes[data-etiquettes="0"] .moment-etiquette { visibility: visible; }
-:is(html.secours, html:not(.js)) .moment-planche { height: auto; width: min(100%, 520px); }
-:is(html.secours, html:not(.js)) .moment-table { order: 0; }
+:is(html.secours, html:not(.js)) .moment-indice, :is(html.secours, html:not(.js)) .moment-tourner { display: none; }
 
 /* 4. Collection : six cartes, l'étiquette de prix pend à son fil. */
 .collection { padding-block: clamp(70px, 10vw, 140px); }

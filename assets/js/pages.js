@@ -3,7 +3,7 @@
    L'atelier : l'aiguille qui coud les trois valeurs, les échantillons coupés aux ciseaux cranteurs, la bobine qui se dévide.
    Retouches : le mètre ruban qui se déroule, la couture qui relie les étapes, la demande en trois étapes.
    Contact : le cachet qui se pose sur la carte postale, le bouton qui se coud. 404 : le bouton qui saute. */
-import { suivre, lacher } from './socle/index.js?v=2';
+import { suivre, lacher } from './socle/index.js?v=3';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);

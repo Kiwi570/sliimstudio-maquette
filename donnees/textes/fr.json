@@ -114,7 +114,13 @@
     "ajouterCourt": "Ajouter",
     "ajouterAria": "Ajouter {nom} au panier",
     "manifesteCitation1": "Pas de surproduction.",
-    "manifesteCitation2": "Pas de mode jetable."
+    "manifesteCitation2": "Pas de mode jetable.",
+    "momentOnglets": "Aller à une pièce",
+    "momentLoupe": "zoomer sur ce détail",
+    "momentTournerMouvement": "Voir en mouvement",
+    "momentTournerDos": "Voir de dos",
+    "momentTournerDehors": "Voir dehors",
+    "momentRevenir": "Revenir de face"
   },
   "boutique": {
     "surtitre": "La boutique",

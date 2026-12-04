@@ -36,10 +36,12 @@ const PATRONS = {
 };
 /* Étiquettes posées sur la photo : côté (g ou d) et hauteur en %. Textes tirés des fiches du site actuel. */
 const ETIQUETTES = {
-  sabrina: [['g', 26, 'Col façon marin'], ['d', 38, 'Manches légèrement bouffantes'], ['g', 52, 'Poignets resserrés'], ['d', 60, 'Patte de boutonnage'], ['g', 72, 'Broderie anglaise, 100 % coton']],
-  ciara: [['d', 34, 'Ceinture tressée'], ['g', 40, 'Taille haute, zip'], ['d', 50, 'Volants superposés'], ['g', 58, 'Découpe asymétrique'], ['d', 70, '100 % coton']],
-  cuban: [['g', 22, 'Chemise oversize, col ouvert'], ['d', 30, 'Poche imprimée du logo'], ['g', 40, 'Manches courtes'], ['d', 52, 'Taille élastique à cordon'], ['g', 70, 'Lin et coton respirant']],
+  sabrina: [['g', 47, 20, 'Col façon marin'], ['g', 35, 36, 'Manches légèrement bouffantes'], ['d', 50, 33, 'Patte de boutonnage'], ['d', 65, 47, 'Poignets resserrés'], ['d', 56, 56, 'Broderie anglaise, 100 % coton']],
+  ciara: [['d', 50, 43, 'Taille haute, ceinture tressée'], ['g', 31, 50, 'Découpe asymétrique'], ['d', 63, 56, 'Volants superposés'], ['g', 45, 61, '100 % coton']],
+  cuban: [['d', 56, 24, 'Chemise oversize, col ouvert'], ['g', 39, 34, 'Poche imprimée du logo'], ['d', 71, 37, 'Manches courtes'], ['g', 51, 46, 'Taille élastique à cordon'], ['d', 60, 75, 'Lin et coton respirant']],
 };
+/* Deuxième face : une autre pose de la pièce (aucune n'est inventée). */
+const DOS = { sabrina: ['sabrina-pas', 'momentTournerMouvement'], ciara: ['ciara-dos', 'momentTournerDos'], cuban: ['dehors-cuban-canal', 'momentTournerDehors'] };
 const ETAPES = ['sabrina', 'ciara', 'cuban'];
 const PHOTO = { sabrina: 'sabrina-face', ciara: 'ciara-face', cuban: 'cuban-face' };
 
@@ -94,11 +96,13 @@ export default (c) => {
 
 <section class="moment" id="piece-par-piece" data-moment data-scene data-entete-cache>
   <div class="moment-collant" data-collant>
-    <div class="moment-texte">
+    <div class="moment-tete">
       <p class="surtitre">${c.t('accueil.momentSurtitre')}</p>
       <h2 class="moment-titre">${c.t('accueil.momentTitre')}</h2>
       <p class="moment-intro">${c.t('accueil.momentTexte')}</p>
-      <ol class="moment-onglets" aria-hidden="true">${ETAPES.map((k, i) => html`<li data-onglet="${i}"><span>${P(k).nom}</span></li>`)}</ol>
+      <div class="moment-onglets" role="group" aria-label="${c.s('accueil.momentOnglets')}">${ETAPES.map((k, i) => html`<button type="button" class="moment-onglet" data-onglet="${i}">${P(k).nom}</button>`)}</div>
+    </div>
+    <div class="moment-fiche">
       <div class="moment-etapes">
         ${ETAPES.map((k, i) => { const p = P(k); return html`<article class="moment-etape" data-etape="${i}">
           <p class="moment-type">${p.type} · ${p.genre === 'elle' ? c.t('accueil.filtreElle') : c.t('accueil.filtreLui')}</p>
@@ -110,14 +114,21 @@ export default (c) => {
         </article>`; })}
       </div>
     </div>
-    <div class="moment-table" aria-hidden="true">
-      <div class="moment-planche">
-        ${ETAPES.map((k, i) => html`<div class="moment-photo" data-photo="${i}"${i === 0 ? brut(' data-effet="patron"') : ''}>${img(c, PHOTO[k], { ratio: '2 / 3', alt: '', sizes: '(max-width: 760px) 80vw, 36vw' })}</div>`)}
+    <div class="moment-table">
+      <div class="moment-planche" data-survol="incline" data-survol-force="3">
+        ${ETAPES.map((k, i) => html`<div class="moment-photo" data-photo="${i}"${i === 0 ? brut(' data-effet="patron"') : ''}>
+          <div class="moment-flip">
+            <div class="moment-face moment-face--avant">${img(c, PHOTO[k], { ratio: '2 / 3', alt: '', sizes: '(max-width: 760px) 70vw, 40vw' })}</div>
+            <div class="moment-face moment-face--dos" data-face="dos">${img(c, DOS[k][0], { ratio: '2 / 3', alt: '', sizes: '(max-width: 760px) 70vw, 40vw' })}</div>
+          </div>
+        </div>`)}
         <span class="moment-indice">${c.t('accueil.momentIndice')}<span aria-hidden="true">↓</span></span>
         <svg class="moment-patron" viewBox="0 0 600 800" aria-hidden="true">
-          ${ETAPES.map((k, i) => html`<g class="patron" data-patron="${i}">${PATRONS[k].map((pc, j) => { const s = disperse(i + 1, j); return html`<g class="piece-patron" data-dx="${s.dx}" data-dy="${s.dy}" data-r="${s.r}"><path class="piece-fond" d="${pc.d}"/><path class="piece-couture" d="${pc.d}"/></g>`; })}</g>`)}
+          ${ETAPES.map((k, i) => html`<g class="patron" data-patron="${i}">${PATRONS[k].map((pc, j) => { const s = disperse(i + 1, j); return html`<g class="piece-patron" data-dx="${s.dx}" data-dy="${s.dy}" data-r="${s.r}"><path class="piece-fond" d="${pc.d}"/><path class="piece-couture" d="${pc.d}"/><path class="piece-fil" d="${pc.d}" pathLength="100"/></g>`; })}</g>`)}
         </svg>
-        ${ETAPES.map((k, i) => html`<div class="moment-etiquettes" data-etiquettes="${i}">${ETIQUETTES[k].map(([cote, y, t]) => html`<span class="moment-etiquette moment-etiquette--${cote}" style="--y:${y}%">${t}</span>`)}</div>`)}
+        ${ETAPES.map((k, i) => html`<div class="moment-etiquettes" data-etiquettes="${i}">${ETIQUETTES[k].map(([cote, x, y, t]) => html`<span class="pastille-pos pastille-pos--${cote}" style="--x:${x}%;--y:${y}%"><button type="button" class="moment-etiquette" data-x="${x}" data-y="${y}" aria-pressed="false" aria-label="${t} : ${c.s('accueil.momentLoupe')}"><span class="pastille-point" aria-hidden="true"></span><span class="pastille-texte">${t}</span></button></span>`)}
+          <button type="button" class="moment-tourner" data-tourner aria-pressed="false" data-libelle-avant="${c.s(`accueil.${DOS[k][1]}`)}" data-libelle-dos="${c.s('accueil.momentRevenir')}"><span aria-hidden="true">↻</span> <span data-tourner-texte>${c.t(`accueil.${DOS[k][1]}`)}</span></button>
+        </div>`)}
       </div>
     </div>
   </div>

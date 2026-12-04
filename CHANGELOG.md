@@ -1,5 +1,15 @@
 # Journal des versions
 
+## v3 · 4 décembre 2026
+La scène « Pièce par pièce » de l'accueil, refaite pour être plus fluide, plus ludique et plus haut de gamme :
+- **Mise en scène** : la photo occupe toute la hauteur de l'écran, collée au bord droit, sans bandes kraft. La fiche de la pièce est une étiquette en carton posée à cheval sur la photo, et le grand titre remplit la gauche.
+- **La couture** : une fois les morceaux du patron posés, un fil moutarde les coud un à un. Puis la pièce portée tombe du haut comme un tissu qu'on déroule, au-dessus du patron.
+- **Des détails précis** : chaque détail est un point posé sur la pièce elle-même (col, poche, ceinture, volants…), avec sa bulle. Les points pulsent pour inviter à les toucher.
+- **La loupe** : toucher un détail zoome la photo sur cet endroit. On le touche de nouveau, ou on appuie sur Échap, pour revenir.
+- **Retourner la pièce** : un bouton fait pivoter la photo en 3D et montre une autre vraie pose : Sabrina en mouvement, Ciara de dos, Cuban dehors au bord du canal.
+- **Des onglets cliquables** : Sabrina, Ciara et Cuban mènent directement à la pièce choisie.
+- **Une légère inclinaison** de la planche suit la souris sur ordinateur.
+
 ## v2 · 4 décembre 2026
 Audit complet de l'expérience (toutes les pages, ordinateur et téléphone), puis ajustements :
 - **Accueil, manifeste** : il ne répète plus le titre de l'ouverture. Il dit maintenant « Pas de surproduction. Pas de mode jetable. », cousu point par point, sur deux lignes nettes. La bande de Naïda en mouvement est moins haute (surtout sur téléphone) et porte une étiquette de prix « Naïda 85 € » qui ouvre sa fiche.

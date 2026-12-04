@@ -2,8 +2,8 @@
    les mesures et la bibliothèque d'effets. Ici : l'intro, le moment « Pièce par pièce », les petites animations
    tirées de la couture (chaque élément animé porte data-effet="nom-du-plan"), le panier simulé, les filtres,
    la fiche de la boutique et la demande de retouche en étapes. */
-import { demarrer, boucle, etat, versObjet, suivre, lacher, quand } from './socle/index.js?v=2';
-import { initPages } from './pages.js?v=2';
+import { demarrer, boucle, etat, versObjet, suivre, lacher, quand, aller } from './socle/index.js?v=3';
+import { initPages } from './pages.js?v=3';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -132,50 +132,104 @@ function initFiltresAccueil() {
   }));
 }
 
-/* ---------- Le moment « Pièce par pièce » : le patron se monte, la pièce portée apparaît. ---------- */
+/* ---------- Le moment « Pièce par pièce » : le patron se pose, le fil le coud, la pièce portée tombe comme un tissu.
+   Ses détails sont des points posés sur la photo : les toucher ouvre une loupe ; le bouton retourne la pièce. ---------- */
 function initMoment() {
   const sec = $('.moment');
   if (!sec || !gsap || !window.ScrollTrigger) return;
+  const planche = $('.moment-planche', sec);
   const patrons = $$('.patron', sec), photos = $$('.moment-photo', sec), etapes = $$('.moment-etape', sec);
   const onglets = $$('[data-onglet]', sec), lots = $$('.moment-etiquettes', sec);
+  const FERME = 'inset(0% 0% 100% 0%)', OUVERT = 'inset(0% 0% 0% 0%)', PARTI = 'inset(100% 0% 0% 0%)';
   patrons.forEach((g, i) => {
     gsap.set(g, { opacity: i === 0 ? 1 : 0 });
     $$('.piece-patron', g).forEach((pc) => gsap.set(pc, { x: +pc.dataset.dx, y: +pc.dataset.dy, rotation: +pc.dataset.r, transformOrigin: '50% 50%' }));
+    gsap.set($$('.piece-fil', g), { strokeDashoffset: 100 });
   });
-  gsap.set(photos, { clipPath: 'circle(0% at 50% 50%)' });
+  gsap.set(photos, { clipPath: FERME });
+
+  /* Loupe et retournement : un seul état à la fois, remis à zéro dès qu'on change de pièce. */
+  let loupe = null;
+  const fermerLoupe = () => {
+    if (!loupe) return;
+    const { bouton, image } = loupe; loupe = null;
+    bouton.setAttribute('aria-pressed', 'false'); planche.classList.remove('loupe');
+    gsap.to(image, { scale: 1, duration: 0.6, ease: 'power3.inOut', overwrite: true });
+  };
+  const ouvrirLoupe = (bouton) => {
+    const i = +bouton.closest('[data-etiquettes]').dataset.etiquettes;
+    const image = $('.moment-face--avant img', photos[i]);
+    if (loupe && loupe.bouton === bouton) { fermerLoupe(); return; }
+    if (loupe) { loupe.bouton.setAttribute('aria-pressed', 'false'); }
+    remettreFace(i);
+    loupe = { bouton, image };
+    bouton.setAttribute('aria-pressed', 'true'); planche.classList.add('loupe');
+    gsap.to(image, { scale: 2.3, transformOrigin: `${bouton.dataset.x}% ${bouton.dataset.y}%`, duration: 0.8, ease: 'power3.inOut', overwrite: true });
+  };
+  const remettreFace = (i) => {
+    const flip = $('.moment-flip', photos[i]), b = $('[data-tourner]', lots[i]);
+    if (!flip.classList.contains('retourne')) return;
+    flip.classList.remove('retourne'); planche.classList.remove('retournee');
+    b.setAttribute('aria-pressed', 'false'); $('[data-tourner-texte]', b).textContent = b.dataset.libelleAvant;
+  };
+  const tourner = (b) => {
+    const i = +b.closest('[data-etiquettes]').dataset.etiquettes, flip = $('.moment-flip', photos[i]);
+    fermerLoupe();
+    const dos = !flip.classList.contains('retourne');
+    flip.classList.toggle('retourne', dos); planche.classList.toggle('retournee', dos);
+    b.setAttribute('aria-pressed', String(dos)); $('[data-tourner-texte]', b).textContent = dos ? b.dataset.libelleDos : b.dataset.libelleAvant;
+  };
+  sec.addEventListener('click', (e) => {
+    const l = e.target.closest('.moment-etiquette'); if (l) { ouvrirLoupe(l); return; }
+    const t = e.target.closest('[data-tourner]'); if (t) tourner(t);
+  });
+  sec.addEventListener('keydown', (e) => { if (e.key === 'Escape' && loupe) { const b = loupe.bouton; fermerLoupe(); b.focus(); } });
+
   let courant = -1, etiq = '';
   const maj = (self) => {
     const t = self.progress * tl.duration();
     const n = Math.min(2, Math.floor(t));
+    sec.classList.toggle('indice-cache', self.progress > 0.02);
     if (n !== courant) {
+      if (courant >= 0) { fermerLoupe(); remettreFace(courant); }
       courant = n;
       etapes.forEach((e, i) => e.classList.toggle('actif', i === n));
-      onglets.forEach((e, i) => e.classList.toggle('actif', i <= n));
+      onglets.forEach((e, i) => { e.classList.toggle('actif', i <= n); e.setAttribute('aria-current', i === n ? 'step' : 'false'); });
       photos.forEach((e, i) => e.classList.toggle('courante', i === n));
     }
-    sec.classList.toggle('indice-cache', self.progress > 0.02);
-    const r = t - n, montrer = r >= 0.6 && (n === 2 || r < 0.88);
+    const r = t - n, montrer = r >= 0.64 && (n === 2 || r < 0.86);
     const cle = `${n}-${montrer}`;
     if (cle !== etiq) {
       etiq = cle;
-      lots.forEach((l, i) => $$('.moment-etiquette', l).forEach((e, j) => {
+      if (!montrer) { fermerLoupe(); remettreFace(n); }
+      lots.forEach((l, i) => {
         const v = montrer && i === n;
-        if (v && !e.classList.contains('vue')) gsap.fromTo(e, { scale: 0.6 }, { scale: 1, duration: 0.35, delay: j * 0.06, ease: 'back.out(2.4)', clearProps: 'transform' });
-        e.classList.toggle('vue', v);
-      }));
+        $$('.moment-etiquette', l).forEach((e, j) => {
+          if (v && !e.classList.contains('vue')) gsap.fromTo(e, { scale: 0.4 }, { scale: 1, duration: 0.45, delay: j * 0.07, ease: 'back.out(2.2)', clearProps: 'transform' });
+          e.classList.toggle('vue', v);
+        });
+        $('[data-tourner]', l).classList.toggle('vue', v);
+      });
     }
   };
   const tl = gsap.timeline({ defaults: { ease: 'power2.out' }, scrollTrigger: { trigger: sec, start: 'top top', end: 'bottom bottom', scrub: 0.6, invalidateOnRefresh: true, onUpdate: maj, onRefresh: maj } });
   patrons.forEach((g, i) => {
     const b = i;
     if (i > 0) tl.set(g, { opacity: 1 }, b + 0.01);
-    tl.to($$('.piece-patron', g), { x: 0, y: 0, rotation: 0, duration: 0.34, stagger: 0.025 }, b + 0.03);
-    tl.to(photos[i], { clipPath: 'circle(75% at 50% 50%)', duration: 0.2, ease: 'power1.inOut' }, b + 0.44);
-    tl.to(g, { opacity: 0, duration: 0.1 }, b + 0.56);
-    if (i < patrons.length - 1) tl.to(photos[i], { clipPath: 'circle(0% at 50% 50%)', duration: 0.12, ease: 'power1.in' }, b + 0.86);
+    tl.to($$('.piece-patron', g), { x: 0, y: 0, rotation: 0, duration: 0.3, stagger: 0.02 }, b + 0.03)
+      .to($$('.piece-fil', g), { strokeDashoffset: 0, duration: 0.16, stagger: 0.012, ease: 'none' }, b + 0.3)
+      .to(photos[i], { clipPath: OUVERT, duration: 0.17, ease: 'power2.inOut' }, b + 0.47)
+      .to(g, { opacity: 0, duration: 0.06 }, b + 0.64);
+    if (i < patrons.length - 1) tl.to(photos[i], { clipPath: PARTI, duration: 0.12, ease: 'power2.in' }, b + 0.87);
   });
   tl.to({}, { duration: 0.12 }, 2.88);
   etapes[0].classList.add('actif'); onglets[0].classList.add('actif');
+
+  /* Onglets : aller directement à une pièce, sa photo et ses détails à l'écran. */
+  onglets.forEach((o, i) => o.addEventListener('click', () => {
+    const st = tl.scrollTrigger;
+    aller(st.start + (st.end - st.start) * ((i + 0.74) / tl.duration()));
+  }));
 }
 
 /* Deuxième pose au survol d'une carte : l'image se crée au premier survol (jamais de balise img vide). */
