@@ -1,0 +1,17 @@
+{
+ "id": "20261204-124242-standard-cible-partiel",
+ "date": "2026-12-04T12:46:07.874Z",
+ "niveau": "standard",
+ "pages": "/,/404,/atelier,/boutique,/contact,/retouches",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 6,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

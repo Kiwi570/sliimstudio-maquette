@@ -1,0 +1,2552 @@
+{
+  "logo-clair": {
+    "nom": "logo-clair",
+    "source": "recu/logo-sliim-marque-vetement.png",
+    "role": "logo",
+    "alt": "Sliim",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "23227db9726fb452",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-clair-240.webp",
+      "logo-clair-480.webp"
+    ],
+    "poids": {
+      "logo-clair-240.webp": 5500,
+      "logo-clair-480.webp": 13600
+    },
+    "media": "c.media({ nom: 'logo-clair', alt: \"Sliim\", sizes: '240px' })"
+  },
+  "ouv-cuban": {
+    "nom": "ouv-cuban",
+    "source": "recu/cuban-4.jpg",
+    "role": "galerie",
+    "alt": "Cuban porté dans les herbes hautes, chemise ouverte et pantalon large en lin et coton",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c6d695bbbf610278",
+    "ratio": "3:4",
+    "largeurs": [
+      640,
+      1000,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "51% 35%",
+    "sujet": {
+      "x": 35.8,
+      "y": 18.3,
+      "l": 32.5,
+      "h": 68.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.29,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1333,
+      "height": 1777,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouv-cuban-640.webp",
+      "ouv-cuban-1000.webp",
+      "ouv-cuban-1320.webp"
+    ],
+    "poids": {
+      "ouv-cuban-640.webp": 181166,
+      "ouv-cuban-1000.webp": 294900,
+      "ouv-cuban-1320.webp": 420324
+    },
+    "media": "c.media({ nom: 'ouv-cuban', alt: \"Cuban porté dans les herbes hautes, chemise ouverte et pantalon large en lin et coton\", cadrage: '51% 35%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "ouv-ciara": {
+    "nom": "ouv-ciara",
+    "source": "recu/sliimstudio-boutique-ligne-creations-3.png",
+    "role": "galerie",
+    "alt": "Ciara, jupe moutarde à volants, devant une grande porte noire",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "90fb1d33b1634540",
+    "ratio": "4:5",
+    "largeurs": [
+      480,
+      740
+    ],
+    "mobile": null,
+    "cadrage": "50% 31%",
+    "sujet": {
+      "x": 9.9,
+      "y": 4.6,
+      "l": 82.8,
+      "h": 93.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 437,
+      "top": 0,
+      "width": 744,
+      "height": 930,
+      "source": [
+        1652,
+        930
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ouv-ciara-480.webp",
+      "ouv-ciara-740.webp"
+    ],
+    "poids": {
+      "ouv-ciara-480.webp": 30610,
+      "ouv-ciara-740.webp": 56418
+    },
+    "media": "c.media({ nom: 'ouv-ciara', alt: \"Ciara, jupe moutarde à volants, devant une grande porte noire\", cadrage: '50% 31%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "naida-mouvement": {
+    "nom": "naida-mouvement",
+    "source": "recu/sliimstudio-boutique-ligne-creations-2.png",
+    "role": "section-fond",
+    "alt": "Naïda en marche, ensemble rayé bleu ciel, trois poses filées",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "23dd143cf3dd6088",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1672
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "0% 24%"
+    },
+    "cadrage": "39% 24%",
+    "sujet": {
+      "x": 65.3,
+      "y": 1.4,
+      "l": 30.6,
+      "h": 96.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1672,
+      "height": 941,
+      "source": [
+        1672,
+        941
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "naida-mouvement-640.webp",
+      "naida-mouvement-1280.webp",
+      "naida-mouvement-1672.webp",
+      "naida-mouvement-mobile-640.webp",
+      "naida-mouvement-mobile-1080.webp"
+    ],
+    "poids": {
+      "naida-mouvement-640.webp": 10612,
+      "naida-mouvement-1280.webp": 26522,
+      "naida-mouvement-1672.webp": 38442,
+      "naida-mouvement-mobile-640.webp": 14004,
+      "naida-mouvement-mobile-1080.webp": 28702
+    },
+    "media": "c.media({ nom: 'naida-mouvement', alt: \"Naïda en marche, ensemble rayé bleu ciel, trois poses filées\", cadrage: '39% 24%', cadrageMobile: '0% 24%', sizes: '100vw' })"
+  },
+  "sabrina-face": {
+    "nom": "sabrina-face",
+    "source": "recu/grand/sabrina-2.jpg",
+    "role": "produit",
+    "alt": "Sabrina, robe blanche en broderie anglaise, col marin et manches bouffantes",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "474d2c4f0a663f9a",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "47% 48%",
+    "sujet": {
+      "x": 36.4,
+      "y": 3.1,
+      "l": 22.7,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.92,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.84,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sabrina-face-480.webp",
+      "sabrina-face-960.webp",
+      "sabrina-face-1320.webp"
+    ],
+    "poids": {
+      "sabrina-face-480.webp": 9624,
+      "sabrina-face-960.webp": 29606,
+      "sabrina-face-1320.webp": 47314
+    },
+    "media": "c.media({ nom: 'sabrina-face', alt: \"Sabrina, robe blanche en broderie anglaise, col marin et manches bouffantes\", cadrage: '47% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "sabrina-pas": {
+    "nom": "sabrina-pas",
+    "source": "recu/grand/sabrina.jpg",
+    "role": "produit",
+    "alt": "Sabrina portée, en mouvement",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9a3786e5734ad9da",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 44%",
+    "sujet": {
+      "x": 4.5,
+      "y": 3.1,
+      "l": 59.1,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.46,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sabrina-pas-480.webp",
+      "sabrina-pas-960.webp"
+    ],
+    "poids": {
+      "sabrina-pas-480.webp": 10140,
+      "sabrina-pas-960.webp": 29126
+    },
+    "media": "c.media({ nom: 'sabrina-pas', alt: \"Sabrina portée, en mouvement\", cadrage: '46% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "sabrina-pose": {
+    "nom": "sabrina-pose",
+    "source": "recu/grand/sabrina-3.jpg",
+    "role": "produit",
+    "alt": "Sabrina, main dans les cheveux",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "000ec4e19b02fea0",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 34%",
+    "sujet": {
+      "x": 31.8,
+      "y": 3.1,
+      "l": 27.3,
+      "h": 93.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.92,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sabrina-pose-480.webp",
+      "sabrina-pose-960.webp"
+    ],
+    "poids": {
+      "sabrina-pose-480.webp": 10748,
+      "sabrina-pose-960.webp": 35996
+    },
+    "media": "c.media({ nom: 'sabrina-pose', alt: \"Sabrina, main dans les cheveux\", cadrage: '46% 34%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "sabrina-detail": {
+    "nom": "sabrina-detail",
+    "source": "recu/grand/sabrina-4.jpg",
+    "role": "produit",
+    "alt": "Détail du col marin et de la broderie anglaise de Sabrina",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "3fdb5e94f52cf099",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 26%",
+    "sujet": {
+      "x": 13.6,
+      "y": 0,
+      "l": 63.6,
+      "h": 90.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.43,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.29,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "sabrina-detail-480.webp",
+      "sabrina-detail-960.webp"
+    ],
+    "poids": {
+      "sabrina-detail-480.webp": 37426,
+      "sabrina-detail-960.webp": 106380
+    },
+    "media": "c.media({ nom: 'sabrina-detail', alt: \"Détail du col marin et de la broderie anglaise de Sabrina\", cadrage: '47% 26%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "naida-face": {
+    "nom": "naida-face",
+    "source": "recu/grand/miniature-naida.jpg",
+    "role": "produit",
+    "alt": "Naïda, ensemble rayé bleu ciel, top une épaule et pantalon large",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "924c61950b2a726c",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 50%",
+    "sujet": {
+      "x": 27.8,
+      "y": 10.2,
+      "l": 38.9,
+      "h": 89.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.76,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.61,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.58,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 18,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        2345
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "naida-face-480.webp",
+      "naida-face-960.webp"
+    ],
+    "poids": {
+      "naida-face-480.webp": 11184,
+      "naida-face-960.webp": 34144
+    },
+    "media": "c.media({ nom: 'naida-face', alt: \"Naïda, ensemble rayé bleu ciel, top une épaule et pantalon large\", cadrage: '49% 50%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "naida-pose": {
+    "nom": "naida-pose",
+    "source": "recu/grand/miniature-naida-2.jpg",
+    "role": "produit",
+    "alt": "Naïda, mains sur les hanches",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "24c171c4401df466",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 45%",
+    "sujet": {
+      "x": 22.7,
+      "y": 3.1,
+      "l": 45.5,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.72,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.5,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "naida-pose-480.webp",
+      "naida-pose-960.webp"
+    ],
+    "poids": {
+      "naida-pose-480.webp": 10670,
+      "naida-pose-960.webp": 28646
+    },
+    "media": "c.media({ nom: 'naida-pose', alt: \"Naïda, mains sur les hanches\", cadrage: '49% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "naida-profil": {
+    "nom": "naida-profil",
+    "source": "recu/grand/miniature-naida-5.jpg",
+    "role": "produit",
+    "alt": "Naïda de trois quarts",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "129b661f762a8a19",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 40%",
+    "sujet": {
+      "x": 35.9,
+      "y": 3.1,
+      "l": 28.1,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.91,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.87,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 74,
+      "top": 0,
+      "width": 1173,
+      "height": 1760,
+      "source": [
+        1320,
+        1760
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "naida-profil-480.webp",
+      "naida-profil-960.webp"
+    ],
+    "poids": {
+      "naida-profil-480.webp": 10322,
+      "naida-profil-960.webp": 35142
+    },
+    "media": "c.media({ nom: 'naida-profil', alt: \"Naïda de trois quarts\", cadrage: '50% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "eliann-face": {
+    "nom": "eliann-face",
+    "source": "recu/grand/eliann.jpg",
+    "role": "produit",
+    "alt": "Éliann, jupe grise mi-longue à volants superposés",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ecc6a9625e6e61e3",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "51% 47%",
+    "sujet": {
+      "x": 31.8,
+      "y": 0,
+      "l": 40.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "eliann-face-480.webp",
+      "eliann-face-960.webp"
+    ],
+    "poids": {
+      "eliann-face-480.webp": 18314,
+      "eliann-face-960.webp": 56576
+    },
+    "media": "c.media({ nom: 'eliann-face', alt: \"Éliann, jupe grise mi-longue à volants superposés\", cadrage: '51% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "eliann-pas": {
+    "nom": "eliann-pas",
+    "source": "recu/grand/eliann-2.jpg",
+    "role": "produit",
+    "alt": "Éliann en marche, volants en mouvement",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "68399883453b6bfb",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 48%",
+    "sujet": {
+      "x": 27.3,
+      "y": 6.3,
+      "l": 45.5,
+      "h": 84.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.63,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "eliann-pas-480.webp",
+      "eliann-pas-960.webp"
+    ],
+    "poids": {
+      "eliann-pas-480.webp": 15012,
+      "eliann-pas-960.webp": 42496
+    },
+    "media": "c.media({ nom: 'eliann-pas', alt: \"Éliann en marche, volants en mouvement\", cadrage: '49% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "eliann-sac": {
+    "nom": "eliann-sac",
+    "source": "recu/grand/eliann-3.jpg",
+    "role": "produit",
+    "alt": "Éliann portée avec un top gris",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "6bbeb346a03c9945",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 51%",
+    "sujet": {
+      "x": 18.2,
+      "y": 6.3,
+      "l": 59.1,
+      "h": 90.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1319,
+      "height": 1979,
+      "source": [
+        1320,
+        1979
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "eliann-sac-480.webp",
+      "eliann-sac-960.webp"
+    ],
+    "poids": {
+      "eliann-sac-480.webp": 18986,
+      "eliann-sac-960.webp": 52076
+    },
+    "media": "c.media({ nom: 'eliann-sac', alt: \"Éliann portée avec un top gris\", cadrage: '46% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "ciara-face": {
+    "nom": "ciara-face",
+    "source": "recu/grand/ciara.jpg",
+    "role": "produit",
+    "alt": "Ciara, jupe courte moutarde à volants, taille haute",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e9b8cbc82f8d9e7c",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "48% 53%",
+    "sujet": {
+      "x": 22.7,
+      "y": 15.6,
+      "l": 50,
+      "h": 75
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.65,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ciara-face-480.webp",
+      "ciara-face-960.webp",
+      "ciara-face-1320.webp"
+    ],
+    "poids": {
+      "ciara-face-480.webp": 11326,
+      "ciara-face-960.webp": 29196,
+      "ciara-face-1320.webp": 45638
+    },
+    "media": "c.media({ nom: 'ciara-face', alt: \"Ciara, jupe courte moutarde à volants, taille haute\", cadrage: '48% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "ciara-dos": {
+    "nom": "ciara-dos",
+    "source": "recu/grand/ciara-2.jpg",
+    "role": "produit",
+    "alt": "Ciara de dos, ceinture tressée et volants",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bf4a574683b29892",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "49% 51%",
+    "sujet": {
+      "x": 22.7,
+      "y": 18.8,
+      "l": 45.5,
+      "h": 68.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.65,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.62,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ciara-dos-480.webp",
+      "ciara-dos-960.webp"
+    ],
+    "poids": {
+      "ciara-dos-480.webp": 12262,
+      "ciara-dos-960.webp": 33076
+    },
+    "media": "c.media({ nom: 'ciara-dos', alt: \"Ciara de dos, ceinture tressée et volants\", cadrage: '49% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "ciara-accroupie": {
+    "nom": "ciara-accroupie",
+    "source": "recu/grand/ciara-3.jpg",
+    "role": "produit",
+    "alt": "Ciara portée, accroupie",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "0bef67c42e25cd4b",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "50% 62%",
+    "sujet": {
+      "x": 13.6,
+      "y": 18.8,
+      "l": 72.7,
+      "h": 68.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.64,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ciara-accroupie-480.webp",
+      "ciara-accroupie-960.webp"
+    ],
+    "poids": {
+      "ciara-accroupie-480.webp": 15814,
+      "ciara-accroupie-960.webp": 40538
+    },
+    "media": "c.media({ nom: 'ciara-accroupie', alt: \"Ciara portée, accroupie\", cadrage: '50% 62%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "cuban-face": {
+    "nom": "cuban-face",
+    "source": "recu/grand/cuban-2.jpg",
+    "role": "produit",
+    "alt": "Cuban, chemise oversize ouverte et pantalon large crème",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e81edf82697696ab",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960,
+      1320
+    ],
+    "mobile": null,
+    "cadrage": "48% 28%",
+    "sujet": {
+      "x": 27.3,
+      "y": 6.3,
+      "l": 40.9,
+      "h": 40.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cuban-face-480.webp",
+      "cuban-face-960.webp",
+      "cuban-face-1320.webp"
+    ],
+    "poids": {
+      "cuban-face-480.webp": 10352,
+      "cuban-face-960.webp": 33562,
+      "cuban-face-1320.webp": 58744
+    },
+    "media": "c.media({ nom: 'cuban-face', alt: \"Cuban, chemise oversize ouverte et pantalon large crème\", cadrage: '48% 28%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "equality-creme": {
+    "nom": "equality-creme",
+    "source": "recu/grand/e-quality.jpg",
+    "role": "produit",
+    "alt": "E-quality, T-shirt oversize crème",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dd3ef1976a9d3235",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 34%",
+    "sujet": {
+      "x": 31.8,
+      "y": 6.3,
+      "l": 31.8,
+      "h": 53.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.79,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.75,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.66,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equality-creme-480.webp",
+      "equality-creme-960.webp"
+    ],
+    "poids": {
+      "equality-creme-480.webp": 7992,
+      "equality-creme-960.webp": 26010
+    },
+    "media": "c.media({ nom: 'equality-creme', alt: \"E-quality, T-shirt oversize crème\", cadrage: '47% 34%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "equality-dos": {
+    "nom": "equality-dos",
+    "source": "recu/grand/e-quality-4.jpg",
+    "role": "produit",
+    "alt": "Dos du T-shirt E-quality, logo Sliim brodé",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "36af46a9c1ef5e96",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 29%",
+    "sujet": {
+      "x": 27.3,
+      "y": 6.3,
+      "l": 68.2,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 1,
+      "width": 1320,
+      "height": 1980,
+      "source": [
+        1320,
+        1981
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equality-dos-480.webp",
+      "equality-dos-960.webp"
+    ],
+    "poids": {
+      "equality-dos-480.webp": 12808,
+      "equality-dos-960.webp": 60418
+    },
+    "media": "c.media({ nom: 'equality-dos', alt: \"Dos du T-shirt E-quality, logo Sliim brodé\", cadrage: '47% 29%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "equality-noir": {
+    "nom": "equality-noir",
+    "source": "recu/grand/e-quality-2.jpg",
+    "role": "produit",
+    "alt": "T-shirt oversize noir porté avec un pantalon écru",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "94ec08722752e71f",
+    "ratio": "2:3",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "47% 42%",
+    "sujet": {
+      "x": 27.3,
+      "y": 15.6,
+      "l": 36.4,
+      "h": 43.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.8,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.74,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1319,
+      "height": 1979,
+      "source": [
+        1320,
+        1979
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "equality-noir-480.webp",
+      "equality-noir-960.webp"
+    ],
+    "poids": {
+      "equality-noir-480.webp": 8294,
+      "equality-noir-960.webp": 24802
+    },
+    "media": "c.media({ nom: 'equality-noir', alt: \"T-shirt oversize noir porté avec un pantalon écru\", cadrage: '47% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '2 / 3' })"
+  },
+  "dehors-ciara-champ": {
+    "nom": "dehors-ciara-champ",
+    "source": "recu/grand/liim-sliimstudio.jpg",
+    "role": "galerie",
+    "alt": "Ciara dans un champ d'herbes sèches, ciel bleu",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "84a79692330cbc2c",
+    "ratio": "9:16",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "49% 41%",
+    "sujet": {
+      "x": 5.6,
+      "y": 12.5,
+      "l": 77.8,
+      "h": 65.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.12,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 2347,
+      "source": [
+        1320,
+        2347
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-ciara-champ-480.webp",
+      "dehors-ciara-champ-900.webp"
+    ],
+    "poids": {
+      "dehors-ciara-champ-480.webp": 123660,
+      "dehors-ciara-champ-900.webp": 299924
+    },
+    "media": "c.media({ nom: 'dehors-ciara-champ', alt: \"Ciara dans un champ d'herbes sèches, ciel bleu\", cadrage: '49% 41%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "dehors-cuban-champ": {
+    "nom": "dehors-cuban-champ",
+    "source": "recu/grand/liim-sliimstudio-6.jpg",
+    "role": "galerie",
+    "alt": "Cuban dans les herbes hautes au soleil",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "b26e8fd3e24b0b06",
+    "ratio": "9:16",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "45% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 3.1,
+      "l": 100,
+      "h": 96.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 2347,
+      "source": [
+        1320,
+        2347
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-cuban-champ-480.webp",
+      "dehors-cuban-champ-900.webp"
+    ],
+    "poids": {
+      "dehors-cuban-champ-480.webp": 85088,
+      "dehors-cuban-champ-900.webp": 248180
+    },
+    "media": "c.media({ nom: 'dehors-cuban-champ', alt: \"Cuban dans les herbes hautes au soleil\", cadrage: '45% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "dehors-ciara-porte": {
+    "nom": "dehors-ciara-porte",
+    "source": "recu/grand/liim-sliimstudio-11.jpg",
+    "role": "galerie",
+    "alt": "Ciara devant une porte cochère verte",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "3e948c8a6feeb148",
+    "ratio": "9:16",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "48% 66%",
+    "sujet": {
+      "x": 6.3,
+      "y": 26.2,
+      "l": 87.5,
+      "h": 73.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 293,
+      "width": 1320,
+      "height": 2347,
+      "source": [
+        1320,
+        2640
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-ciara-porte-480.webp",
+      "dehors-ciara-porte-900.webp"
+    ],
+    "poids": {
+      "dehors-ciara-porte-480.webp": 41964,
+      "dehors-ciara-porte-900.webp": 103086
+    },
+    "media": "c.media({ nom: 'dehors-ciara-porte', alt: \"Ciara devant une porte cochère verte\", cadrage: '48% 66%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '9 / 16' })"
+  },
+  "dehors-noir-porte": {
+    "nom": "dehors-noir-porte",
+    "source": "recu/grand/liim-sliimstudio-12.jpg",
+    "role": "galerie",
+    "alt": "T-shirt noir devant une porte en bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ed3fba43b336b1eb",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "48% 55%",
+    "sujet": {
+      "x": 5.6,
+      "y": 0,
+      "l": 88.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 586,
+      "width": 1320,
+      "height": 1760,
+      "source": [
+        1320,
+        2346
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-noir-porte-480.webp",
+      "dehors-noir-porte-900.webp"
+    ],
+    "poids": {
+      "dehors-noir-porte-480.webp": 13364,
+      "dehors-noir-porte-900.webp": 30944
+    },
+    "media": "c.media({ nom: 'dehors-noir-porte', alt: \"T-shirt noir devant une porte en bois\", cadrage: '48% 55%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "dehors-cuban-ponton": {
+    "nom": "dehors-cuban-ponton",
+    "source": "recu/liim-sliimstudio-8.jpg",
+    "role": "galerie",
+    "alt": "Cuban assis sur un ponton au bord de l'eau",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "2c8c0bfae7c818b6",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "47% 37%",
+    "sujet": {
+      "x": 21.3,
+      "y": 14.8,
+      "l": 51.5,
+      "h": 51
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.34,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-cuban-ponton-480.webp",
+      "dehors-cuban-ponton-900.webp"
+    ],
+    "poids": {
+      "dehors-cuban-ponton-480.webp": 31720,
+      "dehors-cuban-ponton-900.webp": 77938
+    },
+    "media": "c.media({ nom: 'dehors-cuban-ponton', alt: \"Cuban assis sur un ponton au bord de l'eau\", cadrage: '47% 37%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "dehors-cuban-canal": {
+    "nom": "dehors-cuban-canal",
+    "source": "recu/cuban-3.jpg",
+    "role": "galerie",
+    "alt": "Cuban au bord d'un canal",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c54882972ece7064",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "49% 39%",
+    "sujet": {
+      "x": 31.9,
+      "y": 18.7,
+      "l": 35.9,
+      "h": 81.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 109,
+      "width": 1333,
+      "height": 1777,
+      "source": [
+        1333,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-cuban-canal-480.webp",
+      "dehors-cuban-canal-900.webp"
+    ],
+    "poids": {
+      "dehors-cuban-canal-480.webp": 78562,
+      "dehors-cuban-canal-900.webp": 207464
+    },
+    "media": "c.media({ nom: 'dehors-cuban-canal', alt: \"Cuban au bord d'un canal\", cadrage: '49% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "dehors-creme-mur": {
+    "nom": "dehors-creme-mur",
+    "source": "recu/liim-sliimstudio-7.png",
+    "role": "galerie",
+    "alt": "T-shirt crème devant un mur de béton",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "df883fe5dc5d8bfe",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "53% 17%",
+    "sujet": {
+      "x": 35.1,
+      "y": 1.4,
+      "l": 35.6,
+      "h": 35.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.58,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.51,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-creme-mur-480.webp",
+      "dehors-creme-mur-900.webp"
+    ],
+    "poids": {
+      "dehors-creme-mur-480.webp": 14232,
+      "dehors-creme-mur-900.webp": 35394
+    },
+    "media": "c.media({ nom: 'dehors-creme-mur', alt: \"T-shirt crème devant un mur de béton\", cadrage: '53% 17%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "dehors-dos-logo": {
+    "nom": "dehors-dos-logo",
+    "source": "recu/liim-sliimstudio-5.png",
+    "role": "galerie",
+    "alt": "Dos d'un T-shirt crème brodé du logo",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c91e75efe6d10be5",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "48% 46%",
+    "sujet": {
+      "x": 30.9,
+      "y": 22.1,
+      "l": 33.8,
+      "h": 48.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.7,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.56,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-dos-logo-480.webp",
+      "dehors-dos-logo-900.webp"
+    ],
+    "poids": {
+      "dehors-dos-logo-480.webp": 13184,
+      "dehors-dos-logo-900.webp": 68114
+    },
+    "media": "c.media({ nom: 'dehors-dos-logo', alt: \"Dos d'un T-shirt crème brodé du logo\", cadrage: '48% 46%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "dehors-eliann-drap": {
+    "nom": "dehors-eliann-drap",
+    "source": "recu/liim-sliimstudio-3.jpg",
+    "role": "galerie",
+    "alt": "Éliann allongée sur un drap blanc",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "aa206be05a1c4980",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "29% 44%",
+    "sujet": {
+      "x": 6.3,
+      "y": 27.2,
+      "l": 91.7,
+      "h": 55.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.26,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 2000,
+      "source": [
+        1500,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-eliann-drap-480.webp",
+      "dehors-eliann-drap-900.webp"
+    ],
+    "poids": {
+      "dehors-eliann-drap-480.webp": 22706,
+      "dehors-eliann-drap-900.webp": 71362
+    },
+    "media": "c.media({ nom: 'dehors-eliann-drap', alt: \"Éliann allongée sur un drap blanc\", cadrage: '29% 44%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "dehors-sabrina-portrait": {
+    "nom": "dehors-sabrina-portrait",
+    "source": "recu/grand/liim-sliimstudio-2.jpg",
+    "role": "galerie",
+    "alt": "Sabrina en portrait, broderie anglaise",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "09c27e9102b8abf7",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "47% 39%",
+    "sujet": {
+      "x": 22.2,
+      "y": 16.7,
+      "l": 44.4,
+      "h": 75.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.57,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1760,
+      "source": [
+        1320,
+        2347
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-sabrina-portrait-480.webp",
+      "dehors-sabrina-portrait-900.webp"
+    ],
+    "poids": {
+      "dehors-sabrina-portrait-480.webp": 20058,
+      "dehors-sabrina-portrait-900.webp": 53808
+    },
+    "media": "c.media({ nom: 'dehors-sabrina-portrait', alt: \"Sabrina en portrait, broderie anglaise\", cadrage: '47% 39%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "dehors-equality-portrait": {
+    "nom": "dehors-equality-portrait",
+    "source": "recu/grand/sliimstudio-boutique-ligne-creations-4.jpg",
+    "role": "galerie",
+    "alt": "Portrait en T-shirt crème brodé Sliim devant un mur patiné",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "feedae8e356c34d3",
+    "ratio": "3:4",
+    "largeurs": [
+      480,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "49% 63%",
+    "sujet": {
+      "x": 0,
+      "y": 6.3,
+      "l": 100,
+      "h": 93.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1319,
+      "height": 1759,
+      "source": [
+        1320,
+        1759
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "dehors-equality-portrait-480.webp",
+      "dehors-equality-portrait-900.webp"
+    ],
+    "poids": {
+      "dehors-equality-portrait-480.webp": 22746,
+      "dehors-equality-portrait-900.webp": 60782
+    },
+    "media": "c.media({ nom: 'dehors-equality-portrait', alt: \"Portrait en T-shirt crème brodé Sliim devant un mur patiné\", cadrage: '49% 63%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '3 / 4' })"
+  },
+  "grok/atelier-table": {
+    "nom": "grok/atelier-table",
+    "source": "recu/grok/atelier-table.jpg",
+    "role": "section-fond",
+    "alt": "Table de coupe : pièces de patron en papier kraft, craie, ciseaux et mètre ruban",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "cb080254714075df",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "46% 68%"
+    },
+    "cadrage": "72% 67%",
+    "sujet": {
+      "x": 53.1,
+      "y": 22.2,
+      "l": 43.8,
+      "h": 77.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.84,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/atelier-table-640.webp",
+      "grok/atelier-table-1280.webp",
+      "grok/atelier-table-1920.webp",
+      "grok/atelier-table-mobile-640.webp",
+      "grok/atelier-table-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/atelier-table-640.webp": 23328,
+      "grok/atelier-table-1280.webp": 134782,
+      "grok/atelier-table-1920.webp": 248280,
+      "grok/atelier-table-mobile-640.webp": 81110,
+      "grok/atelier-table-mobile-1080.webp": 190094
+    },
+    "media": "c.media({ nom: 'grok/atelier-table', alt: \"Table de coupe : pièces de patron en papier kraft, craie, ciseaux et mètre ruban\", cadrage: '72% 67%', cadrageMobile: '46% 68%', sizes: '100vw' })"
+  },
+  "grok/atelier-lieu": {
+    "nom": "grok/atelier-lieu",
+    "source": "recu/grand/atelier-lieu.jpg",
+    "role": "galerie",
+    "alt": "Petit atelier de couture : machine à coudre près d'une fenêtre, mur de briques",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8a58cc744f60a36f",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "26% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 86.4,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 66,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/atelier-lieu-640.webp",
+      "grok/atelier-lieu-1000.webp"
+    ],
+    "poids": {
+      "grok/atelier-lieu-640.webp": 77606,
+      "grok/atelier-lieu-1000.webp": 150898
+    },
+    "media": "c.media({ nom: 'grok/atelier-lieu', alt: \"Petit atelier de couture : machine à coudre près d'une fenêtre, mur de briques\", cadrage: '26% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/tissus": {
+    "nom": "grok/tissus",
+    "source": "recu/grand/tissus.jpg",
+    "role": "galerie",
+    "alt": "Pile de tissus pliés : broderie anglaise, rayure bleu ciel, coton moutarde, lin, jersey crème",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "9bd69b7cfd4f4ee7",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1000
+    ],
+    "mobile": null,
+    "cadrage": "38% 50%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 95.5,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 66,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/tissus-640.webp",
+      "grok/tissus-1000.webp"
+    ],
+    "poids": {
+      "grok/tissus-640.webp": 42616,
+      "grok/tissus-1000.webp": 91898
+    },
+    "media": "c.media({ nom: 'grok/tissus', alt: \"Pile de tissus pliés : broderie anglaise, rayure bleu ciel, coton moutarde, lin, jersey crème\", cadrage: '38% 50%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '4 / 5' })"
+  },
+  "grok/retouche": {
+    "nom": "grok/retouche",
+    "source": "recu/grok/retouche.jpg",
+    "role": "section-fond",
+    "alt": "Ourlet épinglé, trait de craie et mètre ruban sur la table de retouche",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "4625624124c55673",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "41% 67%"
+    },
+    "cadrage": "63% 43%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 90.6,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/retouche-640.webp",
+      "grok/retouche-1280.webp",
+      "grok/retouche-1920.webp",
+      "grok/retouche-mobile-640.webp",
+      "grok/retouche-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/retouche-640.webp": 17482,
+      "grok/retouche-1280.webp": 62802,
+      "grok/retouche-1920.webp": 106708,
+      "grok/retouche-mobile-640.webp": 35990,
+      "grok/retouche-mobile-1080.webp": 79458
+    },
+    "media": "c.media({ nom: 'grok/retouche', alt: \"Ourlet épinglé, trait de craie et mètre ruban sur la table de retouche\", cadrage: '63% 43%', cadrageMobile: '41% 67%', sizes: '100vw' })"
+  },
+  "grok/404": {
+    "nom": "grok/404",
+    "source": "recu/grok/404.jpg",
+    "role": "section-fond",
+    "alt": "Une couture interrompue, le fil qui pend et l'aiguille posée à côté",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "51f8b9c7fd98ea97",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 45%"
+    },
+    "cadrage": "68% 45%",
+    "sujet": {
+      "x": 3.1,
+      "y": 0,
+      "l": 96.9,
+      "h": 88.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "grok/404-640.webp",
+      "grok/404-1280.webp",
+      "grok/404-mobile-640.webp",
+      "grok/404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/404-640.webp": 24298,
+      "grok/404-1280.webp": 85624,
+      "grok/404-mobile-640.webp": 56534,
+      "grok/404-mobile-1080.webp": 105366
+    },
+    "media": "c.media({ nom: 'grok/404', alt: \"Une couture interrompue, le fil qui pend et l'aiguille posée à côté\", cadrage: '68% 45%', cadrageMobile: '50% 45%', sizes: '100vw' })"
+  }
+}

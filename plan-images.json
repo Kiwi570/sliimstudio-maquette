@@ -1,0 +1,482 @@
+[
+ {
+  "source": "recu/logo-sliim-marque-vetement.png",
+  "nom": "logo-clair",
+  "role": "logo",
+  "alt": "Sliim"
+ },
+ {
+  "source": "recu/cuban-4.jpg",
+  "nom": "ouv-cuban",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   640,
+   1000,
+   1320
+  ],
+  "alt": "Cuban porté dans les herbes hautes, chemise ouverte et pantalon large en lin et coton",
+  "beaute": 5,
+  "page": "accueil"
+ },
+ {
+  "source": "recu/sliimstudio-boutique-ligne-creations-3.png",
+  "nom": "ouv-ciara",
+  "role": "galerie",
+  "ratio": "4:5",
+  "largeurs": [
+   480,
+   740
+  ],
+  "alt": "Ciara, jupe moutarde à volants, devant une grande porte noire",
+  "beaute": 5
+ },
+ {
+  "source": "recu/sliimstudio-boutique-ligne-creations-2.png",
+  "nom": "naida-mouvement",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1672
+  ],
+  "mobile": "4:5",
+  "alt": "Naïda en marche, ensemble rayé bleu ciel, trois poses filées",
+  "beaute": 4,
+  "zone_texte": "gauche"
+ },
+ {
+  "source": "recu/grand/sabrina-2.jpg",
+  "nom": "sabrina-face",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960,
+   1320
+  ],
+  "alt": "Sabrina, robe blanche en broderie anglaise, col marin et manches bouffantes",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/sabrina.jpg",
+  "nom": "sabrina-pas",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Sabrina portée, en mouvement",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/sabrina-3.jpg",
+  "nom": "sabrina-pose",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Sabrina, main dans les cheveux",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/sabrina-4.jpg",
+  "nom": "sabrina-detail",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Détail du col marin et de la broderie anglaise de Sabrina",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/miniature-naida.jpg",
+  "nom": "naida-face",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Naïda, ensemble rayé bleu ciel, top une épaule et pantalon large",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/miniature-naida-2.jpg",
+  "nom": "naida-pose",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Naïda, mains sur les hanches",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/miniature-naida-5.jpg",
+  "nom": "naida-profil",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Naïda de trois quarts",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/eliann.jpg",
+  "nom": "eliann-face",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Éliann, jupe grise mi-longue à volants superposés",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/eliann-2.jpg",
+  "nom": "eliann-pas",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Éliann en marche, volants en mouvement",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/eliann-3.jpg",
+  "nom": "eliann-sac",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Éliann portée avec un top gris",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/ciara.jpg",
+  "nom": "ciara-face",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960,
+   1320
+  ],
+  "alt": "Ciara, jupe courte moutarde à volants, taille haute",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/ciara-2.jpg",
+  "nom": "ciara-dos",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Ciara de dos, ceinture tressée et volants",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/ciara-3.jpg",
+  "nom": "ciara-accroupie",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Ciara portée, accroupie",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/cuban-2.jpg",
+  "nom": "cuban-face",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960,
+   1320
+  ],
+  "alt": "Cuban, chemise oversize ouverte et pantalon large crème",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/e-quality.jpg",
+  "nom": "equality-creme",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "E-quality, T-shirt oversize crème",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/e-quality-4.jpg",
+  "nom": "equality-dos",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "Dos du T-shirt E-quality, logo Sliim brodé",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/e-quality-2.jpg",
+  "nom": "equality-noir",
+  "role": "produit",
+  "ratio": "2:3",
+  "largeurs": [
+   480,
+   960
+  ],
+  "alt": "T-shirt oversize noir porté avec un pantalon écru",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/liim-sliimstudio.jpg",
+  "nom": "dehors-ciara-champ",
+  "role": "galerie",
+  "ratio": "9:16",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Ciara dans un champ d'herbes sèches, ciel bleu",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grand/liim-sliimstudio-6.jpg",
+  "nom": "dehors-cuban-champ",
+  "role": "galerie",
+  "ratio": "9:16",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Cuban dans les herbes hautes au soleil",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grand/liim-sliimstudio-11.jpg",
+  "nom": "dehors-ciara-porte",
+  "role": "galerie",
+  "ratio": "9:16",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Ciara devant une porte cochère verte",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grand/liim-sliimstudio-12.jpg",
+  "nom": "dehors-noir-porte",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "T-shirt noir devant une porte en bois",
+  "beaute": 4
+ },
+ {
+  "source": "recu/liim-sliimstudio-8.jpg",
+  "nom": "dehors-cuban-ponton",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Cuban assis sur un ponton au bord de l'eau",
+  "beaute": 4
+ },
+ {
+  "source": "recu/cuban-3.jpg",
+  "nom": "dehors-cuban-canal",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Cuban au bord d'un canal",
+  "beaute": 4
+ },
+ {
+  "source": "recu/liim-sliimstudio-7.png",
+  "nom": "dehors-creme-mur",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "T-shirt crème devant un mur de béton",
+  "beaute": 4
+ },
+ {
+  "source": "recu/liim-sliimstudio-5.png",
+  "nom": "dehors-dos-logo",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Dos d'un T-shirt crème brodé du logo",
+  "beaute": 4
+ },
+ {
+  "source": "recu/liim-sliimstudio-3.jpg",
+  "nom": "dehors-eliann-drap",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Éliann allongée sur un drap blanc",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/liim-sliimstudio-2.jpg",
+  "nom": "dehors-sabrina-portrait",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Sabrina en portrait, broderie anglaise",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grand/sliimstudio-boutique-ligne-creations-4.jpg",
+  "nom": "dehors-equality-portrait",
+  "role": "galerie",
+  "ratio": "3:4",
+  "largeurs": [
+   480,
+   900
+  ],
+  "alt": "Portrait en T-shirt crème brodé Sliim devant un mur patiné",
+  "beaute": 4
+ },
+ {
+  "role": "section-fond",
+  "priorite": "indispensable",
+  "nom": "grok/atelier-table",
+  "page": "atelier",
+  "emplacement": "Ouverture de la page L'atelier, plein cadre, titre à gauche",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "gabarit": "ouverture",
+  "consigne_scene": "Wide top-down view of a large cutting table covered with several blank brown kraft paper sewing pattern pieces of different shapes, a piece of tailor's chalk, dressmaker shears, a mustard yellow measuring tape loosely curled, steel pins and a cream thread spool, the left half of the table kept clear and empty for a headline",
+  "alt": "Table de coupe : pièces de patron en papier kraft, craie, ciseaux et mètre ruban",
+  "beaute": 5,
+  "source": "recu/grok/atelier-table.jpg",
+  "source_mobile": "recu/grok/atelier-table-mobile.jpg"
+ },
+ {
+  "role": "galerie",
+  "priorite": "conseillée",
+  "nom": "grok/atelier-lieu",
+  "page": "atelier",
+  "emplacement": "Section « Fait ici, pièce par pièce », grande photo à côté du texte",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1000
+  ],
+  "gabarit": "lieu",
+  "consigne_scene": "Small sewing atelier interior with a red-brick wall, an unbranded sewing machine on a wooden table by a tall window with soft daylight, rolls of natural cotton and linen fabric on a shelf, a dress form left bare, nobody in the room",
+  "alt": "Petit atelier de couture : machine à coudre près d'une fenêtre, mur de briques",
+  "beaute": 4,
+  "source": "recu/grand/atelier-lieu.jpg"
+ },
+ {
+  "role": "galerie",
+  "priorite": "conseillée",
+  "nom": "grok/tissus",
+  "page": "atelier",
+  "emplacement": "Section « Les matières », photo des tissus",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1000
+  ],
+  "gabarit": "texture",
+  "consigne_scene": "Neat stack of folded raw fabrics seen from the side on a pale wooden table: white cotton eyelet embroidery fabric, pale sky-blue fine pinstripe cotton, mustard yellow cotton poplin, natural linen and thick cream cotton jersey, soft daylight, every fold visible",
+  "alt": "Pile de tissus pliés : broderie anglaise, rayure bleu ciel, coton moutarde, lin, jersey crème",
+  "beaute": 5,
+  "source": "recu/grand/tissus.jpg"
+ },
+ {
+  "role": "section-fond",
+  "priorite": "indispensable",
+  "nom": "grok/retouche",
+  "page": "retouches",
+  "emplacement": "Ouverture de la page Retouches, plein cadre, texte à gauche",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "zone_texte": "gauche",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Close-up of a folded trouser hem on a worktable, a straight tailor's chalk line across the fabric, a row of steel pins along the fold, a mustard yellow measuring tape lying beside it and dressmaker shears, no hands, the left half kept calm and empty for a headline",
+  "alt": "Ourlet épinglé, trait de craie et mètre ruban sur la table de retouche",
+  "beaute": 4,
+  "source": "recu/grok/retouche.jpg",
+  "source_mobile": "recu/grok/retouche-mobile.jpg",
+  "mobile": "9:16"
+ },
+ {
+  "role": "section-fond",
+  "priorite": "conseillée",
+  "nom": "grok/404",
+  "page": "404",
+  "emplacement": "Image de la page 404",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280
+  ],
+  "gabarit": "404",
+  "zone_texte": "gauche",
+  "alt": "Une couture interrompue, le fil qui pend et l'aiguille posée à côté",
+  "beaute": 4,
+  "source": "recu/grok/404.jpg",
+  "mobile": "4:5"
+ }
+]

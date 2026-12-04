@@ -1,0 +1,99 @@
+{
+  "client": "Sliim Studio",
+  "activite": "artisanat",
+  "direction": "Pièce par pièce",
+  "date": "2026-12-04T11:55:58.642Z",
+  "images": [
+    {
+      "nom": "atelier-table",
+      "fichier": "atelier-table.jpg",
+      "page": "atelier",
+      "emplacement": "Ouverture de la page L'atelier, plein cadre, titre à gauche",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Wide top-down view of a large cutting table covered with several blank brown kraft paper sewing pattern pieces of different shapes, a piece of tailor's chalk, dressmaker shears, a mustard yellow measuring tape loosely curled, steel pins and a cream thread spool, the left half of the table kept clear and empty for a headline. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, calm, honest and handmade, an independent fashion atelier mood, palette of warm ecru, brown kraft paper, ink black and a touch of mustard yellow, soft northern daylight from a tall window, tactile brown kraft pattern paper, natural cotton and linen, tailor's chalk, set in a small sewing atelier in a red-brick northern French town on a clear late-summer afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "atelier-table-mobile",
+      "fichier": "atelier-table-mobile.jpg",
+      "page": "atelier",
+      "emplacement": "Ouverture de la page L'atelier, version téléphone",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "ouverture",
+      "pieges": [],
+      "consigne": "Tall top-down view of a cutting table with a few blank brown kraft paper sewing pattern pieces, dressmaker shears, a mustard yellow measuring tape and steel pins grouped in the lower half, the upper third kept clear and empty for a headline. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, calm, honest and handmade, an independent fashion atelier mood, palette of warm ecru, brown kraft paper, ink black and a touch of mustard yellow, soft northern daylight from a tall window, tactile brown kraft pattern paper, natural cotton and linen, tailor's chalk, set in a small sewing atelier in a red-brick northern French town on a clear late-summer afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "atelier-lieu",
+      "fichier": "atelier-lieu.jpg",
+      "page": "atelier",
+      "emplacement": "Section « Fait ici, pièce par pièce », grande photo à côté du texte",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "conseillée",
+      "gabarit": "lieu",
+      "pieges": [],
+      "consigne": "Small sewing atelier interior with a red-brick wall, an unbranded sewing machine on a wooden table by a tall window with soft daylight, rolls of natural cotton and linen fabric on a shelf, a dress form left bare, nobody in the room. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Photorealistic editorial still life for a high-end craft workshop, calm, honest and handmade, an independent fashion atelier mood, palette of warm ecru, brown kraft paper, ink black and a touch of mustard yellow, soft northern daylight from a tall window, tactile brown kraft pattern paper, natural cotton and linen, tailor's chalk, set in a small sewing atelier in a red-brick northern French town on a clear late-summer afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "tissus",
+      "fichier": "tissus.jpg",
+      "page": "atelier",
+      "emplacement": "Section « Les matières », photo des tissus",
+      "role": "galerie",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "conseillée",
+      "gabarit": "texture",
+      "pieges": [],
+      "consigne": "Neat stack of folded raw fabrics seen from the side on a pale wooden table: white cotton eyelet embroidery fabric, pale sky-blue fine pinstripe cotton, mustard yellow cotton poplin, natural linen and thick cream cotton jersey, soft daylight, every fold visible. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped. Photorealistic editorial still life for a high-end craft workshop, calm, honest and handmade, an independent fashion atelier mood, palette of warm ecru, brown kraft paper, ink black and a touch of mustard yellow, soft northern daylight from a tall window, tactile brown kraft pattern paper, natural cotton and linen, tailor's chalk, set in a small sewing atelier in a red-brick northern French town on a clear late-summer afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "retouche",
+      "fichier": "retouche.jpg",
+      "page": "retouches",
+      "emplacement": "Ouverture de la page Retouches, plein cadre, texte à gauche",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Close-up of a folded trouser hem on a worktable, a straight tailor's chalk line across the fabric, a row of steel pins along the fold, a mustard yellow measuring tape lying beside it and dressmaker shears, no hands, the left half kept calm and empty for a headline. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, calm, honest and handmade, an independent fashion atelier mood, palette of warm ecru, brown kraft paper, ink black and a touch of mustard yellow, soft northern daylight from a tall window, tactile brown kraft pattern paper, natural cotton and linen, tailor's chalk, set in a small sewing atelier in a red-brick northern French town on a clear late-summer afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "retouche-mobile",
+      "fichier": "retouche-mobile.jpg",
+      "page": "retouches",
+      "emplacement": "Ouverture de la page Retouches, version téléphone",
+      "role": "section-fond",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "indispensable",
+      "gabarit": "scene-metier",
+      "pieges": [],
+      "consigne": "Tall close-up of a folded trouser hem on a worktable, a tailor's chalk line, steel pins along the fold and a mustard yellow measuring tape, all in the lower half, no hands, the upper third calm and empty. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic editorial still life for a high-end craft workshop, calm, honest and handmade, an independent fashion atelier mood, palette of warm ecru, brown kraft paper, ink black and a touch of mustard yellow, soft northern daylight from a tall window, tactile brown kraft pattern paper, natural cotton and linen, tailor's chalk, set in a small sewing atelier in a red-brick northern French town on a clear late-summer afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "404",
+      "fichier": "404.jpg",
+      "page": "404",
+      "emplacement": "Image de la page 404",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "conseillée",
+      "gabarit": "404",
+      "pieges": [],
+      "consigne": "A hand-stitched seam interrupted halfway, one loose thread dangling and the needle lying next to it on brown kraft pattern paper, natural cotton and linen, tailor's chalk, raking light, a gentle touch of humour. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic editorial still life for a high-end craft workshop, calm, honest and handmade, an independent fashion atelier mood, palette of warm ecru, brown kraft paper, ink black and a touch of mustard yellow, soft northern daylight from a tall window, tactile brown kraft pattern paper, natural cotton and linen, tailor's chalk, set in a small sewing atelier in a red-brick northern French town on a clear late-summer afternoon, soft raking light that reveals the texture of the material, gentle shadows, shallow depth of field, subtle film grain, calm and tactile, modern minimal composition with generous negative space. No finished piece, no artwork, no product presented as the craftsman's own work, no branded machine, no tattoo designs, no people's faces. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}

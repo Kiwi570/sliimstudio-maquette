@@ -1,0 +1,488 @@
+{
+  "echecs": [
+    {
+      "niveau": "echec",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/404",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#debut > div.introuvable-texte:nth-of-type(1) > p.visuellement-cache:nth-of-type(4) « La page que vous cherchez n'existe pas, ou plus. L »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "768×1024 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "accessibilité (axe) : scrollable-region-focusable",
+      "detail": "Scrollable region must have keyboard access",
+      "etape": "mesures",
+      "page": "/atelier",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": ".rue-portes",
+      "lieux": [
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "titres dans l’ordre",
+      "detail": "h1 suivi de h3",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "div.grille-pieces.fx-fini:nth-of-type(2) > article.carte-piece:nth-of-type(1) > div.carte-texte > h3 « Sabrina »",
+      "lieux": [
+        "390×844 normal",
+        "1366×768 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.76:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div#sabrina > div.fiche-volet:nth-of-type(2) > div.fiche-texte:nth-of-type(2) > p.moment-type:nth-of-type(1) « Robe · Pour elle »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.76:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div#naida > div.fiche-volet:nth-of-type(2) > div.fiche-texte:nth-of-type(2) > p.moment-type:nth-of-type(1) « Ensemble top et pantalon · Pour elle »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.76:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div#eliann > div.fiche-volet:nth-of-type(2) > div.fiche-texte:nth-of-type(2) > p.moment-type:nth-of-type(1) « Jupe mi-longue · Pour elle »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.76:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div#ciara > div.fiche-volet:nth-of-type(2) > div.fiche-texte:nth-of-type(2) > p.moment-type:nth-of-type(1) « Jupe courte · Pour elle »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.76:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div#cuban > div.fiche-volet:nth-of-type(2) > div.fiche-texte:nth-of-type(2) > p.moment-type:nth-of-type(1) « Ensemble chemise et pantalon · Pour lui »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "contraste insuffisant",
+      "detail": "1.76:1 (minimum 4.5:1)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div#e-quality > div.fiche-volet:nth-of-type(2) > div.fiche-texte:nth-of-type(2) > p.moment-type:nth-of-type(1) « T-shirt oversize · Pour lui »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "titres dans l’ordre",
+      "detail": "h1 suivi de h3",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "div.grille-pieces:nth-of-type(2) > article.carte-piece:nth-of-type(1) > div.carte-texte > h3 « Sabrina »",
+      "lieux": [
+        "390×844 sansJs",
+        "1366×768 sansJs"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "textes qui se chevauchent",
+      "detail": "avec section#debut > div.carte-postale:nth-of-type(2) > span.cachet:nth-of-type(1) > span:nth-of-type(2) « Lille »",
+      "etape": "mesures",
+      "page": "/contact",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#debut > div.carte-postale:nth-of-type(2) > span.cachet:nth-of-type(1) > span:nth-of-type(1) « Sliim »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "1366×768 sansJs",
+        "390×844 sansWebgl",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "texte coupé",
+      "detail": "coupé par section#debut > div.r-ouv-texte:nth-of-type(1) > div.metre > svg.metre-ruban",
+      "etape": "mesures",
+      "page": "/retouches",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "div.r-ouv-texte:nth-of-type(1) > div.metre > svg.metre-ruban > text:nth-of-type(3)",
+      "lieux": [
+        "768×1024 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/atelier",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#fin.bande.kraft",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    },
+    {
+      "niveau": "echec",
+      "controle": "section sans effet au défilement",
+      "detail": "aucun élément data-effet (bibliothèque : data-anime=\"lignes|mots|lettres|cascade|rideau\", data-fx ; ou petite animation du projet marquée data-effet)",
+      "etape": "mouvement",
+      "page": "/retouches",
+      "taille": "1366×768",
+      "mode": "normal",
+      "selecteur": "section#demande.demande.kraft",
+      "lieux": [
+        "1366×768 normal",
+        "390×844 normal"
+      ]
+    }
+  ],
+  "aRegarder": [
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "contact.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "« à compléter » visible",
+      "detail": "1 fois hors du pied de page : remplacer par une phrase vraie qui oriente le visiteur (« Tarifs selon la saison, donnés à la réservation ») ou retirer l'élément, et le noter dans la fiche du README (sauf sens propre : « dossier à compléter »)",
+      "etape": "fichiers",
+      "page": "retouches.html",
+      "lieux": [
+        ""
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/",
+      "taille": "390×844",
+      "mode": "sansJs",
+      "selecteur": "section#dehors « Dehors Portées en ville, et loin d'elle. Des porte »",
+      "lieux": [
+        "390×844 sansJs",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/atelier",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#valeurs « Trois choses qu'on respecte. Les personnes Une mod »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/atelier",
+      "taille": "768×1024",
+      "mode": "normal",
+      "selecteur": "section#fin « Les pièces sont en boutique. Voir la boutique »",
+      "lieux": [
+        "768×1024 normal",
+        "390×844 normal",
+        "320×568 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#fiches « Coupe et finitions »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/boutique",
+      "taille": "320×568",
+      "mode": "normal",
+      "selecteur": "section#retouche « Pas tout à fait votre taille ? Sliim retouche auss »",
+      "lieux": [
+        "320×568 normal",
+        "390×844 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "1366×768 sansWebgl",
+        "320×568 sansJs"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "premier écran : information clé hors de l’écran",
+      "detail": "",
+      "etape": "mesures",
+      "page": "/retouches",
+      "taille": "844×390",
+      "mode": "normal",
+      "selecteur": "section#debut > div.r-ouv-texte:nth-of-type(1) > p.r-ouv-info:nth-of-type(4) « 1 h · prix selon la retouche · réponse par e-mail »",
+      "lieux": [
+        "844×390 normal"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/retouches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#etapes « Comment ça se passe 1 Vous décrivez Le vêtement et »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    },
+    {
+      "niveau": "regarder",
+      "controle": "section sans visuel",
+      "detail": "une belle photo ou un visuel animé quand le contenu s’y prête ; une section de texte peut rester typographique (v11)",
+      "etape": "mesures",
+      "page": "/retouches",
+      "taille": "390×844",
+      "mode": "normal",
+      "selecteur": "section#demande « Votre demande de retouche Trois étapes : le vêteme »",
+      "lieux": [
+        "390×844 normal",
+        "320×568 normal",
+        "768×1024 normal",
+        "844×390 normal",
+        "390×844 sansJs",
+        "1366×768 normal",
+        "1920×1080 normal",
+        "390×844 sansWebgl",
+        "1366×768 sansJs",
+        "320×568 sansJs",
+        "1366×768 sansWebgl"
+      ]
+    }
+  ],
+  "nonLances": [
+    {
+      "controle": "Safari (WebKit)",
+      "raison": "WebKit ne peut pas s’installer ici : vérification à faire dans Safari sur le Mac (liste dans le rapport)",
+      "etape": "safari"
+    }
+  ],
+  "oks": {
+    "vercel.json": 1,
+    ".vercelignore": 1,
+    "robots.txt": 1,
+    "numéro de version": 1,
+    "langues": 1,
+    "objet d’ouverture": 5,
+    "intro vers l’objet": 1,
+    "moment de l’accueil": 1,
+    "mesures": 66,
+    "balayage": 5,
+    "films d’ouverture": 8,
+    "films de transition": 8,
+    "bords de l’écran": 5,
+    "intro accélérable et passable": 7,
+    "menu": 1,
+    "clavier": 6,
+    "liens et boutons": 6,
+    "liens profonds": 10,
+    "liens vers la page en cours": 5,
+    "changements de hauteur": 4,
+    "parcours du projet": 1,
+    "fluidité": 8,
+    "défilement selon l’appareil": 5,
+    "mouvement": 8,
+    "effets du plan": 18,
+    "souris immobile": 1,
+    "vitesse": 5,
+    "captures": 1
+  },
+  "infos": [
+    "Numéro de version des fichiers : ?v=1",
+    "Journal v1 : 8 étape(s) notée(s), 34 min de travail pour 95 min de budget, 5 min d’attente de l’utilisateur.",
+    "Audit standard : étapes lourdes sur /, /atelier, /boutique, /retouches.",
+    "Accessibilité : axe-core 4.12.1 en plus des contrôles intégrés.",
+    "Ouverture / (1366×768) : 2623 ms depuis le premier octet",
+    "Ouverture /atelier (1366×768) : 2486 ms depuis le premier octet",
+    "film de l'ouverture /atelier 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Ouverture /boutique (1366×768) : 2488 ms depuis le premier octet",
+    "Ouverture /retouches (1366×768) : 2460 ms depuis le premier octet",
+    "Ouverture / (390×844) : 2643 ms depuis le premier octet",
+    "Ouverture /atelier (390×844) : 2479 ms depuis le premier octet",
+    "Ouverture /boutique (390×844) : 2490 ms depuis le premier octet",
+    "Ouverture /retouches (390×844) : 2455 ms depuis le premier octet",
+    "bords de l’écran / 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "bords de l’écran /atelier 1366×768 : réussi à la tentative 2 (avant : cdpSession.send: Protocol error (Page.startScreencast): Not attached to an active page)",
+    "Bords de l’écran : 401 images d’intro, 10 de voile et 110 de menu jugées (panneau immobile couvrant tout l’écran), barre de défilement classique de 15 px.",
+    "Tient dans l'écran / : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /atelier : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /boutique : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /contact : aucune section épinglée ou plein écran.",
+    "Tient dans l'écran /retouches : aucune section épinglée ou plein écran.",
+    "Fluidité / 1366×768 (molette) : 0 % d'images lentes sur 487, tâche la plus longue 0 ms",
+    "Fluidité /atelier 1366×768 (molette) : 0 % d'images lentes sur 275, tâche la plus longue 0 ms",
+    "Fluidité /boutique 1366×768 (molette) : 0 % d'images lentes sur 185, tâche la plus longue 0 ms",
+    "Fluidité /retouches 1366×768 (molette) : 0 % d'images lentes sur 172, tâche la plus longue 0 ms",
+    "Fluidité / 390×844 (doigt) : 0 % d'images lentes sur 1360, tâche la plus longue 0 ms",
+    "Fluidité /atelier 390×844 (doigt) : 0 % d'images lentes sur 1340, tâche la plus longue 0 ms",
+    "Fluidité /boutique 390×844 (doigt) : 0 % d'images lentes sur 1348, tâche la plus longue 0 ms",
+    "Fluidité /retouches 390×844 (doigt) : 0 % d'images lentes sur 1346, tâche la plus longue 0 ms",
+    "mouvement / 1366×768 : 7 section(s) sur 7 bougent au défilement",
+    "mouvement /atelier 1366×768 : 5 section(s) sur 6 bougent au défilement",
+    "mouvement /boutique 1366×768 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /retouches 1366×768 : 2 section(s) sur 3 bougent au défilement",
+    "mouvement / 390×844 : 7 section(s) sur 7 bougent au défilement",
+    "mouvement /atelier 390×844 : 5 section(s) sur 6 bougent au défilement",
+    "mouvement /boutique 390×844 : 3 section(s) sur 3 bougent au défilement",
+    "mouvement /retouches 390×844 : 2 section(s) sur 3 bougent au défilement",
+    "Vitesse / : 0.50 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /atelier : 0.26 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /boutique : 0.37 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /contact : 0.24 s de calcul au chargement (téléphone ralenti).",
+    "Vitesse /retouches : 0.28 s de calcul au chargement (téléphone ralenti)."
+  ],
+  "grille": []
+}

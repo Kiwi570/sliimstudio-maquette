@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L&#39;atelier : l&#39;art de ralentir, Sliim Studio</title>
+<meta name="description" content="Une marque indépendante qui refuse la surproduction : chaque vêtement est dessiné et fabriqué à la main, pièce par pièce.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://sliimstudio-maquette.vercel.app/atelier">
+<style>:root{--fond:#EFE9E1;--texte:#1A1714;--voile-fond:#1A1714;--ouverture-fond:#1A1714;--menu-fond:#EFE9E1}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dmsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EFE9E1">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sliim Studio">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="L&#39;atelier : l&#39;art de ralentir, Sliim Studio">
+<meta property="og:description" content="Une marque indépendante qui refuse la surproduction : chaque vêtement est dessiné et fabriqué à la main, pièce par pièce.">
+<meta property="og:url" content="https://sliimstudio-maquette.vercel.app/atelier">
+<meta property="og:image" content="https://sliimstudio-maquette.vercel.app/assets/partage/atelier-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L&#39;atelier Sliim : table de coupe et patron en papier kraft">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Sliim Studio","url":"https://www.sliimstudio.com","email":"contact@sliimstudio.com","description":"Vêtements éthiques et minimalistes, dessinés et fabriqués à la main, pièce par pièce, pour elle et pour lui. Retouche de vêtements à Lille.","areaServed":"Lille","sameAs":["https://www.instagram.com/sliimstudio/","https://www.instagram.com/sliimvenom/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-ecru.png" alt="" width="360" height="188"><span data-voile-libelle>L&#39;atelier</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-cadre"><svg class="ouverture-couture" viewBox="0 0 300 160" preserveAspectRatio="none" aria-hidden="true"><rect x="4" y="4" width="292" height="152" rx="10" pathLength="100"/></svg><img class="ouverture-logo" src="/assets/images/logo-ecru.png" alt="" width="360" height="188" data-ouverture-objet></div>
+  <p class="ouverture-ligne">Fait main, pièce par pièce</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Sliim Studio" data-libelle="Accueil">
+      <img src="/assets/images/logo-encre.png" alt="" width="360" height="188">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier" aria-current="page">L&#39;atelier</a></li><li><a href="/retouches" data-libelle="Retouches">Retouches</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" class="bouton panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false"><span>Panier</span> <span class="panier-compte" data-panier-compte>0</span></button>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:2"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier" aria-current="page">L&#39;atelier</a></li><li style="--i:3"><a href="/retouches" class="menu-lien" data-libelle="Retouches">Retouches</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a href="mailto:contact@sliimstudio.com">contact@sliimstudio.com</a></p>
+  <p class="menu-contact"><a href="https://www.instagram.com/sliimstudio/" target="_blank" rel="noopener">@sliimstudio</a> <a href="https://www.instagram.com/sliimvenom/" target="_blank" rel="noopener">@sliimvenom</a> </p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="a-ouv ecran" id="debut">
+  <figure class="media a-ouv-photo" data-grok data-fx="zoom" data-fx-force="10" style="--cadrage:72% 67%;--cadrage-mobile:46% 68%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/atelier-table-mobile-640.webp 640w, /assets/images/grok/atelier-table-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/grok/atelier-table-1280.webp" srcset="/assets/images/grok/atelier-table-640.webp 640w, /assets/images/grok/atelier-table-1280.webp 1280w, /assets/images/grok/atelier-table-1920.webp 1920w" sizes="100vw" alt="Table de coupe : pièces de patron en papier kraft, craie, ciseaux et mètre ruban" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  <div class="a-ouv-carte" data-iris-centre>
+    <p class="surtitre">$liim, l&#39;atelier</p>
+    <h1 data-anime="lignes">L&#39;art de ralentir.</h1>
+    <p class="masque-ecran-bas">Une marque indépendante qui refuse la surproduction et la mode jetable. Ici, on prend le temps.</p>
+    <p class="a-ouv-actions"><a href="/boutique" class="bouton" data-libelle="Boutique" data-action-principale>Voir les pièces</a></p>
+    <p class="a-ouv-info" data-info-cle>Dessiné et fabriqué à la main, pièce par pièce</p>
+  </div>
+</section>
+<section class="valeurs" id="valeurs">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Trois choses qu&#39;on respecte.</h2>
+    <div class="valeurs-fil" aria-hidden="true" data-visuel><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path class="valeurs-points" data-effet="aiguille" d="M0 20 H1200" pathLength="100"/></svg><span class="aiguille"></span></div>
+    <ol class="valeurs-liste" data-anime="cascade">
+      <li><h3>Les personnes</h3><p>Une mode éthique et locale, faite par des mains que l&#39;on connaît.</p></li><li><h3>Les gestes</h3><p>Chaque vêtement est dessiné et fabriqué à la main, pièce par pièce.</p></li><li><h3>Le temps</h3><p>Des pièces durables, porteuses de sens plutôt que de tendance.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="matieres kraft" id="matieres">
+  <div class="conteneur matieres-grille">
+    <div class="matieres-tete">
+      <p class="surtitre">Les matières</p>
+      <h2 data-anime="lignes">Ce qu&#39;il y a dans chaque pièce.</h2>
+      <p>Les compositions exactes, telles qu&#39;elles figurent sur les fiches.</p>
+      <figure class="media matieres-photo" data-grok data-anime="rideau" style="--cadrage:38% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/tissus-1000.webp" srcset="/assets/images/grok/tissus-640.webp 640w, /assets/images/grok/tissus-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 34vw" alt="Pile de tissus pliés : broderie anglaise, rayure bleu ciel, coton moutarde, lin, jersey crème" width="1000" height="1250" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    </div>
+    <ul class="echantillons">
+      <li class="echantillon" style="--i:0;--teinte:#F6F3EE">
+        <span class="echantillon-tissu" data-effet="cranteurs" aria-hidden="true"></span>
+        <div><h3>Sabrina</h3><p>100 % coton, broderies anglaises ajourées</p></div>
+      </li><li class="echantillon" style="--i:1;--teinte:#A9BEE8">
+        <span class="echantillon-tissu" data-effet="cranteurs-suite" aria-hidden="true"></span>
+        <div><h3>Naïda</h3><p>70 % coton, 27 % polyamide, 3 % élasthanne</p></div>
+      </li><li class="echantillon" style="--i:2;--teinte:#6E6E70">
+        <span class="echantillon-tissu" data-effet="cranteurs-suite" aria-hidden="true"></span>
+        <div><h3>Éliann</h3><p>70 % coton, 27 % polyamide, 3 % élasthanne (affiché sur le site actuel, à confirmer)</p></div>
+      </li><li class="echantillon" style="--i:3;--teinte:#E0A21E">
+        <span class="echantillon-tissu" data-effet="cranteurs-suite" aria-hidden="true"></span>
+        <div><h3>Ciara</h3><p>100 % coton</p></div>
+      </li><li class="echantillon" style="--i:4;--teinte:#E4DACB">
+        <span class="echantillon-tissu" data-effet="cranteurs-suite" aria-hidden="true"></span>
+        <div><h3>Cuban</h3><p>Lin et coton, respirant</p></div>
+      </li><li class="echantillon" style="--i:5;--teinte:#EFE6D3">
+        <span class="echantillon-tissu" data-effet="cranteurs-suite" aria-hidden="true"></span>
+        <div><h3>E-quality</h3><p>100 % coton épais, 275 à 285 g/m²</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="fait" id="pieces">
+  <div class="conteneur fait-grille">
+    <figure class="media fait-photo" data-grok data-fx="parallaxe" data-fx-force="8" style="--cadrage:26% 50%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/grok/atelier-lieu-1000.webp" srcset="/assets/images/grok/atelier-lieu-640.webp 640w, /assets/images/grok/atelier-lieu-1000.webp 1000w" sizes="(max-width: 760px) 100vw, 42vw" alt="Petit atelier de couture : machine à coudre près d&#39;une fenêtre, mur de briques" width="1000" height="1250" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+    <div class="fait-texte">
+      <svg class="bobine" viewBox="0 0 120 120" aria-hidden="true"><g class="bobine-tour" data-effet="bobine"><circle cx="60" cy="60" r="46"/><circle cx="60" cy="60" r="34"/><circle cx="60" cy="60" r="10"/><path d="M60 14 V26 M60 94 V106 M14 60 H26 M94 60 H106"/></g></svg>
+      <p class="surtitre">Pièce par pièce</p>
+      <h2 data-anime="lignes">Moins de pièces, plus de soin.</h2>
+      <p>Chaque vêtement est dessiné puis fabriqué à la main, une pièce après l&#39;autre. Les séries restent petites : c&#39;est ce qui permet de soigner les coutures, les volants, la tenue d&#39;un col.</p>
+      <p>Les pièces artisanales sont signées Sliim, et fabriquées en édition limitée.</p>
+    </div>
+  </div>
+</section>
+<section class="rue sombre" id="rue">
+  <div class="conteneur">
+    <p class="surtitre">Ancré dans la rue</p>
+    <h2 data-anime="lignes">Minimaliste, brut et vrai.</h2>
+    <p class="rue-texte">Un style né dans la rue, des portes cochères aux murs patinés.</p>
+    <div class="rue-portes" tabindex="0" role="region" aria-label="Ancré dans la rue">
+      <div class="rue-porte" style="--i:0"><figure class="media " data-fx="parallaxe" data-fx-force="6" style="--cadrage:48% 66%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-ciara-porte-900.webp" srcset="/assets/images/dehors-ciara-porte-480.webp 480w, /assets/images/dehors-ciara-porte-900.webp 900w" sizes="(max-width: 760px) 80vw, 30vw" alt="Ciara devant une porte cochère verte" width="900" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="rue-porte" style="--i:1"><figure class="media " data-fx="parallaxe" data-fx-force="9" style="--cadrage:48% 55%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-noir-porte-900.webp" srcset="/assets/images/dehors-noir-porte-480.webp 480w, /assets/images/dehors-noir-porte-900.webp 900w" sizes="(max-width: 760px) 80vw, 30vw" alt="T-shirt noir devant une porte en bois" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="rue-porte" style="--i:2"><figure class="media " data-fx="parallaxe" data-fx-force="12" style="--cadrage:53% 17%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-creme-mur-900.webp" srcset="/assets/images/dehors-creme-mur-480.webp 480w, /assets/images/dehors-creme-mur-900.webp 900w" sizes="(max-width: 760px) 80vw, 30vw" alt="T-shirt crème devant un mur de béton" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+    </div>
+  </div>
+</section>
+<section class="bande kraft" id="fin" data-sans-visuel>
+  <div class="conteneur bande-grille">
+    <h2 data-anime="lignes">Les pièces sont en boutique.</h2>
+    <p><a href="/boutique" class="bouton" data-libelle="Boutique">Voir la boutique</a></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="conteneur pied-haut">
+    <img class="pied-logo" src="/assets/images/logo-ecru.png" alt="Sliim" width="360" height="188" loading="lazy">
+    <form class="pied-lettre" data-formulaire novalidate>
+      <p class="pied-titre">La lettre de Sliim</p>
+      <p>Les nouvelles pièces, avant tout le monde. Pas plus d&#39;une lettre par collection.</p>
+      <div class="pied-champ"><label for="lettre-email" class="visuellement-cache">Votre e-mail</label><input id="lettre-email" name="email" type="email" required autocomplete="email" placeholder="Votre e-mail"><button class="bouton" type="submit">S&#39;inscrire</button></div>
+      <p class="pied-note" data-message-envoi aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="conteneur pied-grille">
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier" aria-current="page">L&#39;atelier</a></li><li><a href="/retouches" data-libelle="Retouches">Retouches</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Écrire</p>
+      <p><a href="mailto:contact@sliimstudio.com">contact@sliimstudio.com</a><br>Lille</p>
+    </div>
+    <div>
+      <p class="pied-titre">Suivre Sliim</p>
+      <ul><li><a href="https://www.instagram.com/sliimstudio/" target="_blank" rel="noopener">Instagram @sliimstudio</a></li><li><a href="https://www.instagram.com/sliimvenom/" target="_blank" rel="noopener">Instagram @sliimvenom</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette réalisée à partir du site actuel de Sliim Studio. © Sliim</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="/boutique" data-libelle="Boutique">Boutique</a>
+  <button type="button" class="bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false">Panier <span class="panier-compte" data-panier-compte>0</span></button>
+</div>
+<div class="panier" id="panier" data-panier data-recouvrement role="dialog" aria-modal="true" aria-labelledby="panier-titre" hidden>
+  <div class="panier-fond" data-panier-fermer></div>
+  <div class="panier-volet">
+    <div class="panier-tete"><h2 id="panier-titre">Panier</h2><button type="button" class="panier-x" data-panier-fermer>Fermer</button></div>
+    <ul class="panier-liste" data-panier-liste></ul>
+    <p class="panier-vide" data-panier-vide>Votre panier est vide. Six pièces vous attendent dans la boutique.</p>
+    <div class="panier-pied">
+      <p class="panier-total"><span>Total</span> <strong data-panier-total>0 €</strong></p>
+      <button type="button" class="bouton" data-panier-commander>Commander</button>
+      <p class="panier-note" data-panier-message aria-live="polite">Maquette : le paiement est simulé, aucune commande n&#39;est envoyée.</p>
+    </div>
+  </div>
+</div>
+<p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
+<script type="application/json" id="donnees-pieces">[{"id":"sabrina","nom":"Sabrina","type":"Robe","prix":70,"image":"/assets/images/sabrina-face-480.webp"},{"id":"naida","nom":"Naïda","type":"Ensemble top et pantalon","prix":85,"image":"/assets/images/naida-face-480.webp"},{"id":"eliann","nom":"Éliann","type":"Jupe mi-longue","prix":55,"image":"/assets/images/eliann-face-480.webp"},{"id":"ciara","nom":"Ciara","type":"Jupe courte","prix":45,"image":"/assets/images/ciara-face-480.webp"},{"id":"cuban","nom":"Cuban","type":"Ensemble chemise et pantalon","prix":120,"image":"/assets/images/cuban-face-480.webp"},{"id":"e-quality","nom":"E-quality","type":"T-shirt oversize","prix":60,"image":"/assets/images/equality-creme-480.webp"}]</script>
+<script type="application/json" id="textes-panier">{"retirer":"Retirer","ajoute":"ajouté au panier","merci":"Merci ! Dans le vrai site, le paiement s'ouvrirait ici. Votre panier a été vidé.","simule":"Maquette : le paiement est simulé, aucune commande n'est envoyée.","taille":"Taille"}</script>
+</body>
+</html>

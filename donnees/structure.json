@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ClothingStore",
+  "name": "Sliim Studio",
+  "url": "https://www.sliimstudio.com",
+  "email": "contact@sliimstudio.com",
+  "description": "Vêtements éthiques et minimalistes, dessinés et fabriqués à la main, pièce par pièce, pour elle et pour lui. Retouche de vêtements à Lille.",
+  "areaServed": "Lille",
+  "sameAs": ["https://www.instagram.com/sliimstudio/", "https://www.instagram.com/sliimvenom/"]
+}

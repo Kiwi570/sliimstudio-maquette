@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Retouches de vêtements à Lille : Sliim Studio</title>
+<meta name="description" content="Une retouche d&#39;une heure, au prix selon le travail. Demande en ligne, réponse par e-mail.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://sliimstudio-maquette.vercel.app/retouches">
+<style>:root{--fond:#EFE9E1;--texte:#1A1714;--voile-fond:#1A1714;--ouverture-fond:#1A1714;--menu-fond:#EFE9E1}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dmsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EFE9E1">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sliim Studio">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Retouches de vêtements à Lille : Sliim Studio">
+<meta property="og:description" content="Une retouche d&#39;une heure, au prix selon le travail. Demande en ligne, réponse par e-mail.">
+<meta property="og:url" content="https://sliimstudio-maquette.vercel.app/retouches">
+<meta property="og:image" content="https://sliimstudio-maquette.vercel.app/assets/partage/retouches-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Retouches Sliim à Lille : ourlet épinglé et mètre ruban">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Sliim Studio","url":"https://www.sliimstudio.com","email":"contact@sliimstudio.com","description":"Vêtements éthiques et minimalistes, dessinés et fabriqués à la main, pièce par pièce, pour elle et pour lui. Retouche de vêtements à Lille.","areaServed":"Lille","sameAs":["https://www.instagram.com/sliimstudio/","https://www.instagram.com/sliimvenom/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-ecru.png" alt="" width="360" height="188"><span data-voile-libelle>Retouches</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-cadre"><svg class="ouverture-couture" viewBox="0 0 300 160" preserveAspectRatio="none" aria-hidden="true"><rect x="4" y="4" width="292" height="152" rx="10" pathLength="100"/></svg><img class="ouverture-logo" src="/assets/images/logo-ecru.png" alt="" width="360" height="188" data-ouverture-objet></div>
+  <p class="ouverture-ligne">Fait main, pièce par pièce</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Sliim Studio" data-libelle="Accueil">
+      <img src="/assets/images/logo-encre.png" alt="" width="360" height="188">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/retouches" data-libelle="Retouches" aria-current="page">Retouches</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" class="bouton panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false"><span>Panier</span> <span class="panier-compte" data-panier-compte>0</span></button>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:2"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:3"><a href="/retouches" class="menu-lien" data-libelle="Retouches" aria-current="page">Retouches</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a href="mailto:contact@sliimstudio.com">contact@sliimstudio.com</a></p>
+  <p class="menu-contact"><a href="https://www.instagram.com/sliimstudio/" target="_blank" rel="noopener">@sliimstudio</a> <a href="https://www.instagram.com/sliimvenom/" target="_blank" rel="noopener">@sliimvenom</a> </p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="r-ouv" id="debut">
+  <div class="r-ouv-texte">
+    <p class="surtitre">Retouches à Lille</p>
+    <h1 data-anime="lignes">À votre mesure.</h1>
+    <div class="metre" aria-hidden="true">
+      <svg class="metre-ruban" data-effet="metre-ruban" viewBox="0 0 600 46" preserveAspectRatio="xMinYMid slice">
+        <rect x="0" y="4" width="600" height="38" rx="3"/>
+        <line x1="5" y1="4" x2="5" y2="26"/><line x1="15" y1="4" x2="15" y2="13"/><line x1="25" y1="4" x2="25" y2="13"/><line x1="35" y1="4" x2="35" y2="13"/><line x1="45" y1="4" x2="45" y2="13"/><line x1="55" y1="4" x2="55" y2="20"/><line x1="65" y1="4" x2="65" y2="13"/><line x1="75" y1="4" x2="75" y2="13"/><line x1="85" y1="4" x2="85" y2="13"/><line x1="95" y1="4" x2="95" y2="13"/><line x1="105" y1="4" x2="105" y2="26"/><line x1="115" y1="4" x2="115" y2="13"/><line x1="125" y1="4" x2="125" y2="13"/><line x1="135" y1="4" x2="135" y2="13"/><line x1="145" y1="4" x2="145" y2="13"/><line x1="155" y1="4" x2="155" y2="20"/><line x1="165" y1="4" x2="165" y2="13"/><line x1="175" y1="4" x2="175" y2="13"/><line x1="185" y1="4" x2="185" y2="13"/><line x1="195" y1="4" x2="195" y2="13"/><line x1="205" y1="4" x2="205" y2="26"/><line x1="215" y1="4" x2="215" y2="13"/><line x1="225" y1="4" x2="225" y2="13"/><line x1="235" y1="4" x2="235" y2="13"/><line x1="245" y1="4" x2="245" y2="13"/><line x1="255" y1="4" x2="255" y2="20"/><line x1="265" y1="4" x2="265" y2="13"/><line x1="275" y1="4" x2="275" y2="13"/><line x1="285" y1="4" x2="285" y2="13"/><line x1="295" y1="4" x2="295" y2="13"/><line x1="305" y1="4" x2="305" y2="26"/><line x1="315" y1="4" x2="315" y2="13"/><line x1="325" y1="4" x2="325" y2="13"/><line x1="335" y1="4" x2="335" y2="13"/><line x1="345" y1="4" x2="345" y2="13"/><line x1="355" y1="4" x2="355" y2="20"/><line x1="365" y1="4" x2="365" y2="13"/><line x1="375" y1="4" x2="375" y2="13"/><line x1="385" y1="4" x2="385" y2="13"/><line x1="395" y1="4" x2="395" y2="13"/><line x1="405" y1="4" x2="405" y2="26"/><line x1="415" y1="4" x2="415" y2="13"/><line x1="425" y1="4" x2="425" y2="13"/><line x1="435" y1="4" x2="435" y2="13"/><line x1="445" y1="4" x2="445" y2="13"/><line x1="455" y1="4" x2="455" y2="20"/><line x1="465" y1="4" x2="465" y2="13"/><line x1="475" y1="4" x2="475" y2="13"/><line x1="485" y1="4" x2="485" y2="13"/><line x1="495" y1="4" x2="495" y2="13"/><line x1="505" y1="4" x2="505" y2="26"/><line x1="515" y1="4" x2="515" y2="13"/><line x1="525" y1="4" x2="525" y2="13"/><line x1="535" y1="4" x2="535" y2="13"/><line x1="545" y1="4" x2="545" y2="13"/><line x1="555" y1="4" x2="555" y2="20"/><line x1="565" y1="4" x2="565" y2="13"/><line x1="575" y1="4" x2="575" y2="13"/><line x1="585" y1="4" x2="585" y2="13"/><line x1="595" y1="4" x2="595" y2="13"/>
+      </svg>
+    </div>
+    <p class="r-ouv-intro masque-ecran-bas">Le vêtement que vous aimez, ajusté par une couturière. Une heure de retouche, au prix selon le travail.</p>
+    <p class="r-ouv-actions"><a class="bouton" href="#demande" data-action-principale>Faire ma demande</a></p>
+    <p class="r-ouv-info" data-info-cle>1 h · prix selon la retouche · réponse par e-mail</p>
+  </div>
+  <div class="r-ouv-media" data-iris-centre>
+    <figure class="media r-ouv-photo" data-grok style="--cadrage:63% 43%;--cadrage-mobile:41% 67%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/retouche-mobile-640.webp 640w, /assets/images/grok/retouche-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 50vw">
+    <img src="/assets/images/grok/retouche-1280.webp" srcset="/assets/images/grok/retouche-640.webp 640w, /assets/images/grok/retouche-1280.webp 1280w, /assets/images/grok/retouche-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 50vw" alt="Ourlet épinglé, trait de craie et mètre ruban sur la table de retouche" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+</section>
+<section class="r-etapes" id="etapes">
+  <div class="conteneur">
+    <h2 data-anime="lignes">Comment ça se passe</h2>
+    <div class="r-etapes-fil" aria-hidden="true" data-visuel><span class="r-point" data-effet="couture-etapes"></span></div>
+    <ol class="r-etapes-liste" data-anime="cascade">
+      <li><span class="r-num" aria-hidden="true">1</span><h3>Vous décrivez</h3><p>Le vêtement et ce qu&#39;il faut changer, en trois étapes.</p></li><li><span class="r-num" aria-hidden="true">2</span><h3>Sliim vous répond</h3><p>Par e-mail, avec le prix et un rendez-vous.</p></li><li><span class="r-num" aria-hidden="true">3</span><h3>Une heure à Lille</h3><p>La retouche est prévue sur une heure.</p></li>
+    </ol>
+  </div>
+</section>
+<section class="demande kraft" id="demande">
+  <div class="conteneur demande-grille">
+    <div class="demande-forme">
+      <h2 data-anime="lignes">Votre demande de retouche</h2>
+      <p>Trois étapes : le vêtement, la retouche, vos coordonnées.</p>
+      <p class="demande-etape" aria-live="polite" data-etape-libelle data-modele="Étape {n} sur 3">Étape 1 sur 3</p>
+      <div class="demande-progres" aria-hidden="true"><span data-progres></span></div>
+      <form class="demande-form" data-demande novalidate>
+        <fieldset class="d-etape" data-d-etape="1">
+          <legend>Quel vêtement ?</legend>
+          <div class="puces"><label class="puce"><input type="radio" name="vetement" value="Robe" required><span>Robe</span></label><label class="puce"><input type="radio" name="vetement" value="Jupe" required><span>Jupe</span></label><label class="puce"><input type="radio" name="vetement" value="Pantalon" required><span>Pantalon</span></label><label class="puce"><input type="radio" name="vetement" value="Haut, chemise" required><span>Haut, chemise</span></label><label class="puce"><input type="radio" name="vetement" value="Veste, manteau" required><span>Veste, manteau</span></label><label class="puce"><input type="radio" name="vetement" value="Autre" required><span>Autre</span></label></div>
+          <label class="case"><input type="checkbox" name="sliim" value="oui"><span>C&#39;est une pièce Sliim</span></label>
+          <p class="d-actions"><button type="button" class="bouton" data-d-suivant>Continuer</button></p>
+        </fieldset>
+        <fieldset class="d-etape" data-d-etape="2" hidden>
+          <legend>Que faut-il retoucher ?</legend>
+          <div class="champ"><label for="d-retouche" class="visuellement-cache">Que faut-il retoucher ?</label><textarea id="d-retouche" name="retouche" rows="4" required aria-describedby="d-retouche-aide"></textarea><p class="aide" id="d-retouche-aide">Par exemple : raccourcir de 3 cm, reprendre la taille, changer une fermeture.</p></div>
+          <p class="d-actions"><button type="button" class="bouton bouton--contour" data-d-precedent>Retour</button><button type="button" class="bouton" data-d-suivant>Continuer</button></p>
+        </fieldset>
+        <fieldset class="d-etape" data-d-etape="3" hidden>
+          <legend>Vos disponibilités</legend>
+          <div class="champ"><label for="d-dispo">Vos disponibilités</label><textarea id="d-dispo" name="dispo" rows="2" aria-describedby="d-dispo-aide"></textarea><p class="aide" id="d-dispo-aide">Jours et moments qui vous arrangent. Sliim vous propose un rendez-vous par e-mail.</p></div>
+          <div class="champ"><label for="d-nom">Votre nom</label><input id="d-nom" name="nom" type="text" autocomplete="name" required></div>
+          <div class="champ"><label for="d-email">Votre e-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+          <p class="mention">Vos données servent seulement à répondre à votre demande. Politique de confidentialité : à compléter.</p>
+          <p class="d-actions"><button type="button" class="bouton bouton--contour" data-d-precedent>Retour</button><button type="submit" class="bouton">Envoyer la demande</button></p>
+        </fieldset>
+        <p class="d-message" data-message-envoi aria-live="polite" tabindex="-1"></p>
+      </form>
+    </div>
+    <aside class="recap" aria-live="polite">
+      <p class="recap-titre">Votre demande</p>
+      <div class="recap-carte" data-visuel><span class="recap-oeillet" aria-hidden="true"></span><p data-recap data-vide="Choisissez un vêtement pour commencer.">Choisissez un vêtement pour commencer.</p></div>
+    </aside>
+  </div>
+</section>
+<script type="application/json" id="textes-demande">{"requis":"Ce champ est nécessaire.","email":"Cette adresse e-mail semble incomplète.","merci":"Merci ! Maquette : la demande n'a pas été envoyée. Dans le vrai site, Sliim vous répondrait par e-mail.","sliim":"C'est une pièce Sliim"}</script>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="conteneur pied-haut">
+    <img class="pied-logo" src="/assets/images/logo-ecru.png" alt="Sliim" width="360" height="188" loading="lazy">
+    <form class="pied-lettre" data-formulaire novalidate>
+      <p class="pied-titre">La lettre de Sliim</p>
+      <p>Les nouvelles pièces, avant tout le monde. Pas plus d&#39;une lettre par collection.</p>
+      <div class="pied-champ"><label for="lettre-email" class="visuellement-cache">Votre e-mail</label><input id="lettre-email" name="email" type="email" required autocomplete="email" placeholder="Votre e-mail"><button class="bouton" type="submit">S&#39;inscrire</button></div>
+      <p class="pied-note" data-message-envoi aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="conteneur pied-grille">
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/retouches" data-libelle="Retouches" aria-current="page">Retouches</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Écrire</p>
+      <p><a href="mailto:contact@sliimstudio.com">contact@sliimstudio.com</a><br>Lille</p>
+    </div>
+    <div>
+      <p class="pied-titre">Suivre Sliim</p>
+      <ul><li><a href="https://www.instagram.com/sliimstudio/" target="_blank" rel="noopener">Instagram @sliimstudio</a></li><li><a href="https://www.instagram.com/sliimvenom/" target="_blank" rel="noopener">Instagram @sliimvenom</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette réalisée à partir du site actuel de Sliim Studio. © Sliim</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="/boutique" data-libelle="Boutique">Boutique</a>
+  <button type="button" class="bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false">Panier <span class="panier-compte" data-panier-compte>0</span></button>
+</div>
+<div class="panier" id="panier" data-panier data-recouvrement role="dialog" aria-modal="true" aria-labelledby="panier-titre" hidden>
+  <div class="panier-fond" data-panier-fermer></div>
+  <div class="panier-volet">
+    <div class="panier-tete"><h2 id="panier-titre">Panier</h2><button type="button" class="panier-x" data-panier-fermer>Fermer</button></div>
+    <ul class="panier-liste" data-panier-liste></ul>
+    <p class="panier-vide" data-panier-vide>Votre panier est vide. Six pièces vous attendent dans la boutique.</p>
+    <div class="panier-pied">
+      <p class="panier-total"><span>Total</span> <strong data-panier-total>0 €</strong></p>
+      <button type="button" class="bouton" data-panier-commander>Commander</button>
+      <p class="panier-note" data-panier-message aria-live="polite">Maquette : le paiement est simulé, aucune commande n&#39;est envoyée.</p>
+    </div>
+  </div>
+</div>
+<p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
+<script type="application/json" id="donnees-pieces">[{"id":"sabrina","nom":"Sabrina","type":"Robe","prix":70,"image":"/assets/images/sabrina-face-480.webp"},{"id":"naida","nom":"Naïda","type":"Ensemble top et pantalon","prix":85,"image":"/assets/images/naida-face-480.webp"},{"id":"eliann","nom":"Éliann","type":"Jupe mi-longue","prix":55,"image":"/assets/images/eliann-face-480.webp"},{"id":"ciara","nom":"Ciara","type":"Jupe courte","prix":45,"image":"/assets/images/ciara-face-480.webp"},{"id":"cuban","nom":"Cuban","type":"Ensemble chemise et pantalon","prix":120,"image":"/assets/images/cuban-face-480.webp"},{"id":"e-quality","nom":"E-quality","type":"T-shirt oversize","prix":60,"image":"/assets/images/equality-creme-480.webp"}]</script>
+<script type="application/json" id="textes-panier">{"retirer":"Retirer","ajoute":"ajouté au panier","merci":"Merci ! Dans le vrai site, le paiement s'ouvrirait ici. Votre panier a été vidé.","simule":"Maquette : le paiement est simulé, aucune commande n'est envoyée.","taille":"Taille"}</script>
+</body>
+</html>

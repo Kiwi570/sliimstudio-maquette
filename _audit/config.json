@@ -1,0 +1,5 @@
+{
+  "siteActuel": "www.sliimstudio.com",
+  "pagesTypes": ["/", "/boutique", "/atelier", "/retouches"],
+  "effets": ["patron", "epingles", "balancier", "surpiqure", "etiquettes", "tirages", "ciseaux", "lacet", "portant", "metre-mini", "aiguille", "cranteurs", "bobine", "metre-ruban", "couture-etapes", "tampon", "bouton-cousu", "point-saute"]
+}

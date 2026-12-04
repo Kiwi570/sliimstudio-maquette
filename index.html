@@ -1,0 +1,433 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sliim Studio : vêtements faits main, pièce par pièce</title>
+<meta name="description" content="Robes, jupes, ensembles et T-shirts éthiques, dessinés et cousus à la main en petite série. Pour elle et pour lui. Retouches à Lille.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://sliimstudio-maquette.vercel.app/">
+<style>:root{--fond:#EFE9E1;--texte:#1A1714;--voile-fond:#1A1714;--ouverture-fond:#1A1714;--menu-fond:#EFE9E1}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/bricolage-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dmsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#EFE9E1">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sliim Studio">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Sliim Studio : vêtements faits main, pièce par pièce">
+<meta property="og:description" content="Robes, jupes, ensembles et T-shirts éthiques, dessinés et cousus à la main en petite série. Pour elle et pour lui. Retouches à Lille.">
+<meta property="og:url" content="https://sliimstudio-maquette.vercel.app/">
+<meta property="og:image" content="https://sliimstudio-maquette.vercel.app/assets/partage/accueil-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sliim Studio : moins, mais mieux. Cuban porté dans les herbes hautes.">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ClothingStore","name":"Sliim Studio","url":"https://www.sliimstudio.com","email":"contact@sliimstudio.com","description":"Vêtements éthiques et minimalistes, dessinés et fabriqués à la main, pièce par pièce, pour elle et pour lui. Retouche de vêtements à Lille.","areaServed":"Lille","sameAs":["https://www.instagram.com/sliimstudio/","https://www.instagram.com/sliimvenom/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-ecru.png" alt="" width="360" height="188"><span data-voile-libelle>Accueil</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-cadre"><svg class="ouverture-couture" viewBox="0 0 300 160" preserveAspectRatio="none" aria-hidden="true"><rect x="4" y="4" width="292" height="152" rx="10" pathLength="100"/></svg><img class="ouverture-logo" src="/assets/images/logo-ecru.png" alt="" width="360" height="188" data-ouverture-objet></div>
+  <p class="ouverture-ligne">Fait main, pièce par pièce</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" aria-label="Sliim Studio" data-libelle="Accueil" aria-current="page">
+      <img src="/assets/images/logo-encre.png" alt="" width="360" height="188">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/retouches" data-libelle="Retouches">Retouches</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" class="bouton panier-bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false"><span>Panier</span> <span class="panier-compte" data-panier-compte>0</span></button>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/boutique" class="menu-lien" data-libelle="Boutique">Boutique</a></li><li style="--i:2"><a href="/atelier" class="menu-lien" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li style="--i:3"><a href="/retouches" class="menu-lien" data-libelle="Retouches">Retouches</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-contact"><a href="mailto:contact@sliimstudio.com">contact@sliimstudio.com</a></p>
+  <p class="menu-contact"><a href="https://www.instagram.com/sliimstudio/" target="_blank" rel="noopener">@sliimstudio</a> <a href="https://www.instagram.com/sliimvenom/" target="_blank" rel="noopener">@sliimvenom</a> </p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv ecran" id="debut">
+  <div class="ouv-texte">
+    <p class="surtitre" data-anime="gsap">Vêtements éthiques, faits main</p>
+    <h1 class="ouv-titre" data-anime="gsap"><span class="ouv-ligne">moins,</span><span class="ouv-ligne">mais mieux.<svg class="ouv-surpiqure" viewBox="0 0 400 16" preserveAspectRatio="none" aria-hidden="true"><path d="M4 9 H396" pathLength="100"/></svg></span></h1>
+    <p class="ouv-intro" data-anime="gsap">Robes, jupes, ensembles et T-shirts dessinés et cousus à la main, pièce par pièce, pour elle et pour lui.</p>
+    <p class="ouv-actions" data-anime="gsap">
+      <a href="/boutique" class="bouton" data-libelle="Boutique" data-action-principale data-survol="magnetique">Voir la boutique</a>
+      <a href="/retouches" class="lien-fleche masque-ecran-bas" data-libelle="Retouches">Demander une retouche</a>
+    </p>
+    <p class="ouv-info" data-info-cle data-anime="gsap">6 pièces · de 45 à 120 € · retouches à Lille</p>
+  </div>
+  <div class="ouv-planche">
+    <div class="ouv-piece ouv-piece--grande" data-iris-centre>
+      <figure class="media " style="--cadrage:51% 35%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/ouv-cuban-1320.webp" srcset="/assets/images/ouv-cuban-640.webp 640w, /assets/images/ouv-cuban-1000.webp 1000w, /assets/images/ouv-cuban-1320.webp 1320w" sizes="(max-width: 760px) 70vw, 34vw" alt="Cuban porté dans les herbes hautes, chemise ouverte et pantalon large en lin et coton" width="1320" height="1760" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+      <span class="couture" aria-hidden="true"></span>
+      <span class="epingle epingle--1" data-effet="epingles" aria-hidden="true"></span><span class="epingle epingle--2" aria-hidden="true"></span>
+    </div>
+    <div class="ouv-piece ouv-piece--petite" data-effet="balancier">
+      <span class="ouv-fil" aria-hidden="true"></span>
+      <figure class="media " style="--cadrage:50% 31%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/ouv-ciara-740.webp" srcset="/assets/images/ouv-ciara-480.webp 480w, /assets/images/ouv-ciara-740.webp 740w" sizes="(max-width: 760px) 40vw, 18vw" alt="Ciara, jupe moutarde à volants, devant une grande porte noire" width="740" height="925" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+      <span class="couture" aria-hidden="true"></span>
+      <span class="epingle epingle--3" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+<section class="manifeste" id="manifeste">
+  <div class="manifeste-texte conteneur">
+    <p class="surtitre">$liim, l&#39;art de ralentir</p>
+    <p class="manifeste-citation">On fait moins, mais mieux.<svg class="manifeste-points" data-effet="surpiqure" viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 H596" pathLength="100"/></svg></p>
+    <p class="manifeste-corps" data-anime="mots">Pas de surproduction, pas de mode jetable. Des vêtements porteurs de sens plutôt que de tendance, dans le respect des personnes, des gestes et du temps.</p>
+    <p><a href="/atelier" class="lien-fleche" data-libelle="L&#39;atelier">Découvrir l&#39;atelier</a></p>
+  </div>
+  <figure class="media manifeste-photo" data-fx="parallaxe" data-fx-force="8" style="--cadrage:39% 24%;--cadrage-mobile:0% 24%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/naida-mouvement-mobile-640.webp 640w, /assets/images/naida-mouvement-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/naida-mouvement-1280.webp" srcset="/assets/images/naida-mouvement-640.webp 640w, /assets/images/naida-mouvement-1280.webp 1280w, /assets/images/naida-mouvement-1672.webp 1672w" sizes="100vw" alt="Naïda en marche, ensemble rayé bleu ciel, trois poses filées" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+</section>
+<section class="moment" id="piece-par-piece" data-moment data-scene data-entete-cache>
+  <div class="moment-collant" data-collant>
+    <div class="moment-texte">
+      <p class="surtitre">Pièce par pièce</p>
+      <h2 class="moment-titre">Du patron à la pièce portée.</h2>
+      <p class="moment-intro">Chaque vêtement est dessiné et fabriqué à la main, pièce par pièce. Faites défiler : le patron se monte.</p>
+      <ol class="moment-onglets" aria-hidden="true"><li data-onglet="0"><span>Sabrina</span></li><li data-onglet="1"><span>Ciara</span></li><li data-onglet="2"><span>Cuban</span></li></ol>
+      <div class="moment-etapes">
+        <article class="moment-etape" data-etape="0">
+          <p class="moment-type">Robe · Pour elle</p>
+          <h3>Sabrina <span class="moment-prix" data-prix>70 €</span></h3>
+          <p class="moment-resume">Robe courte légèrement évasée, longueur genoux, large col façon marin.</p>
+          <p class="moment-matiere">100 % coton, broderies anglaises ajourées</p>
+          <ul class="visuellement-cache"><li>Large col façon marin</li><li>Manches longues légèrement bouffantes</li><li>Poignets légèrement resserrés</li><li>Patte de boutonnage devant</li><li>Coupe légèrement évasée, longueur genoux</li></ul>
+          <p class="moment-actions"><button type="button" class="bouton" data-ajout="sabrina">Ajouter au panier</button><a href="/boutique#sabrina" class="lien-fleche" data-libelle="Boutique">Voir la fiche</a></p>
+        </article><article class="moment-etape" data-etape="1">
+          <p class="moment-type">Jupe courte · Pour elle</p>
+          <h3>Ciara <span class="moment-prix" data-prix>45 €</span></h3>
+          <p class="moment-resume">Jupe courte taille haute, volants superposés à découpe asymétrique.</p>
+          <p class="moment-matiere">100 % coton</p>
+          <ul class="visuellement-cache"><li>Taille haute, ceinture tressée</li><li>Volants superposés à découpe asymétrique</li><li>Fermeture à zip</li><li>Lavage délicat recommandé</li><li>Pièce artisanale, fabrication limitée</li></ul>
+          <p class="moment-actions"><button type="button" class="bouton" data-ajout="ciara">Ajouter au panier</button><a href="/boutique#ciara" class="lien-fleche" data-libelle="Boutique">Voir la fiche</a></p>
+        </article><article class="moment-etape" data-etape="2">
+          <p class="moment-type">Ensemble chemise et pantalon · Pour lui</p>
+          <h3>Cuban <span class="moment-prix" data-prix>120 €</span></h3>
+          <p class="moment-resume">Chemise oversize à porter ouverte ou boutonnée, pantalon large à cordon.</p>
+          <p class="moment-matiere">Lin et coton, respirant</p>
+          <ul class="visuellement-cache"><li>Chemise oversize, col ouvert, manches courtes</li><li>Poche poitrine imprimée du logo</li><li>Pantalon large, taille élastique à cordon</li><li>Lavage délicat recommandé</li><li>Pièce artisanale, fabrication limitée</li></ul>
+          <p class="moment-actions"><button type="button" class="bouton" data-ajout="cuban">Ajouter au panier</button><a href="/boutique#cuban" class="lien-fleche" data-libelle="Boutique">Voir la fiche</a></p>
+        </article>
+      </div>
+    </div>
+    <div class="moment-table" aria-hidden="true">
+      <div class="moment-planche">
+        <div class="moment-photo" data-photo="0" data-effet="patron"><figure class="media " style="--cadrage:47% 48%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/sabrina-face-1320.webp" srcset="/assets/images/sabrina-face-480.webp 480w, /assets/images/sabrina-face-960.webp 960w, /assets/images/sabrina-face-1320.webp 1320w" sizes="(max-width: 760px) 80vw, 36vw" alt="" width="1320" height="1980" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="moment-photo" data-photo="1"><figure class="media " style="--cadrage:48% 53%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/ciara-face-1320.webp" srcset="/assets/images/ciara-face-480.webp 480w, /assets/images/ciara-face-960.webp 960w, /assets/images/ciara-face-1320.webp 1320w" sizes="(max-width: 760px) 80vw, 36vw" alt="" width="1320" height="1980" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="moment-photo" data-photo="2"><figure class="media " style="--cadrage:48% 28%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/cuban-face-1320.webp" srcset="/assets/images/cuban-face-480.webp 480w, /assets/images/cuban-face-960.webp 960w, /assets/images/cuban-face-1320.webp 1320w" sizes="(max-width: 760px) 80vw, 36vw" alt="" width="1320" height="1980" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+        <svg class="moment-patron" viewBox="0 0 600 800" aria-hidden="true">
+          <g class="patron" data-patron="0"><g class="piece-patron" data-dx="57" data-dy="104" data-r="51"><path class="piece-fond" d="M222 262 Q300 300 378 262 L436 640 Q300 668 164 640 Z"/><path class="piece-couture" d="M222 262 Q300 300 378 262 L436 640 Q300 668 164 640 Z"/></g><g class="piece-patron" data-dx="132" data-dy="-217" data-r="-27"><path class="piece-fond" d="M222 268 L150 292 Q104 380 112 474 L168 486 Q190 390 222 336 Z"/><path class="piece-couture" d="M222 268 L150 292 Q104 380 112 474 L168 486 Q190 390 222 336 Z"/></g><g class="piece-patron" data-dx="233" data-dy="-17" data-r="-32"><path class="piece-fond" d="M378 268 L450 292 Q496 380 488 474 L432 486 Q410 390 378 336 Z"/><path class="piece-couture" d="M378 268 L450 292 Q496 380 488 474 L432 486 Q410 390 378 336 Z"/></g><g class="piece-patron" data-dx="149" data-dy="232" data-r="-37"><path class="piece-fond" d="M110 480 L168 492 L163 520 L105 508 Z"/><path class="piece-couture" d="M110 480 L168 492 L163 520 L105 508 Z"/></g><g class="piece-patron" data-dx="180" data-dy="-75" data-r="5"><path class="piece-fond" d="M490 480 L432 492 L437 520 L495 508 Z"/><path class="piece-couture" d="M490 480 L432 492 L437 520 L495 508 Z"/></g><g class="piece-patron" data-dx="149" data-dy="-171" data-r="0"><path class="piece-fond" d="M226 236 L374 236 L366 338 L300 296 L234 338 Z"/><path class="piece-couture" d="M226 236 L374 236 L366 338 L300 296 L234 338 Z"/></g><g class="piece-patron" data-dx="23" data-dy="162" data-r="-5"><path class="piece-fond" d="M291 302 L309 302 L309 470 L291 470 Z"/><path class="piece-couture" d="M291 302 L309 302 L309 470 L291 470 Z"/></g></g><g class="patron" data-patron="1"><g class="piece-patron" data-dx="-107" data-dy="170" data-r="42"><path class="piece-fond" d="M196 236 L404 236 L404 276 L196 276 Z"/><path class="piece-couture" d="M196 236 L404 236 L404 276 L196 276 Z"/></g><g class="piece-patron" data-dx="-61" data-dy="-152" data-r="37"><path class="piece-fond" d="M200 278 L400 278 L426 412 L174 412 Z"/><path class="piece-couture" d="M200 278 L400 278 L426 412 L174 412 Z"/></g><g class="piece-patron" data-dx="5" data-dy="-117" data-r="-41"><path class="piece-fond" d="M178 380 Q300 404 424 372 L452 472 Q300 506 150 478 Z"/><path class="piece-couture" d="M178 380 Q300 404 424 372 L452 472 Q300 506 150 478 Z"/></g><g class="piece-patron" data-dx="72" data-dy="224" data-r="-46"><path class="piece-fond" d="M156 466 Q300 498 446 458 L478 566 Q300 604 126 574 Z"/><path class="piece-couture" d="M156 466 Q300 498 446 458 L478 566 Q300 604 126 574 Z"/></g><g class="piece-patron" data-dx="167" data-dy="3" data-r="-51"><path class="piece-fond" d="M136 560 Q300 596 470 552 L496 640 Q300 684 114 652 Z"/><path class="piece-couture" d="M136 560 Q300 596 470 552 L496 640 Q300 684 114 652 Z"/></g></g><g class="patron" data-patron="2"><g class="piece-patron" data-dx="-138" data-dy="173" data-r="33"><path class="piece-fond" d="M206 160 L296 170 L296 396 L192 396 Z"/><path class="piece-couture" d="M206 160 L296 170 L296 396 L192 396 Z"/></g><g class="piece-patron" data-dx="-199" data-dy="-16" data-r="28"><path class="piece-fond" d="M394 160 L304 170 L304 396 L408 396 Z"/><path class="piece-couture" d="M394 160 L304 170 L304 396 L408 396 Z"/></g><g class="piece-patron" data-dx="-212" data-dy="-165" data-r="23"><path class="piece-fond" d="M206 164 L134 198 L156 276 L210 256 Z"/><path class="piece-couture" d="M206 164 L134 198 L156 276 L210 256 Z"/></g><g class="piece-patron" data-dx="-94" data-dy="134" data-r="-55"><path class="piece-fond" d="M394 164 L466 198 L444 276 L390 256 Z"/><path class="piece-couture" d="M394 164 L466 198 L444 276 L390 256 Z"/></g><g class="piece-patron" data-dx="-39" data-dy="107" data-r="-60"><path class="piece-fond" d="M222 226 L270 226 L270 274 L222 274 Z"/><path class="piece-couture" d="M222 226 L270 226 L270 274 L222 274 Z"/></g><g class="piece-patron" data-dx="71" data-dy="-230" data-r="55"><path class="piece-fond" d="M206 410 L394 410 L394 438 L206 438 Z"/><path class="piece-couture" d="M206 410 L394 410 L394 438 L206 438 Z"/></g><g class="piece-patron" data-dx="87" data-dy="-20" data-r="-23"><path class="piece-fond" d="M206 440 L296 440 L288 716 L196 716 Z"/><path class="piece-couture" d="M206 440 L296 440 L288 716 L196 716 Z"/></g><g class="piece-patron" data-dx="179" data-dy="233" data-r="-28"><path class="piece-fond" d="M394 440 L304 440 L312 716 L404 716 Z"/><path class="piece-couture" d="M394 440 L304 440 L312 716 L404 716 Z"/></g></g>
+        </svg>
+        <div class="moment-etiquettes" data-etiquettes="0"><span class="moment-etiquette moment-etiquette--g" style="--y:26%">Col façon marin</span><span class="moment-etiquette moment-etiquette--d" style="--y:38%">Manches légèrement bouffantes</span><span class="moment-etiquette moment-etiquette--g" style="--y:52%">Poignets resserrés</span><span class="moment-etiquette moment-etiquette--d" style="--y:60%">Patte de boutonnage</span><span class="moment-etiquette moment-etiquette--g" style="--y:72%">Broderie anglaise, 100 % coton</span></div><div class="moment-etiquettes" data-etiquettes="1"><span class="moment-etiquette moment-etiquette--d" style="--y:34%">Ceinture tressée</span><span class="moment-etiquette moment-etiquette--g" style="--y:40%">Taille haute, zip</span><span class="moment-etiquette moment-etiquette--d" style="--y:50%">Volants superposés</span><span class="moment-etiquette moment-etiquette--g" style="--y:58%">Découpe asymétrique</span><span class="moment-etiquette moment-etiquette--d" style="--y:70%">100 % coton</span></div><div class="moment-etiquettes" data-etiquettes="2"><span class="moment-etiquette moment-etiquette--g" style="--y:22%">Chemise oversize, col ouvert</span><span class="moment-etiquette moment-etiquette--d" style="--y:30%">Poche imprimée du logo</span><span class="moment-etiquette moment-etiquette--g" style="--y:40%">Manches courtes</span><span class="moment-etiquette moment-etiquette--d" style="--y:52%">Taille élastique à cordon</span><span class="moment-etiquette moment-etiquette--g" style="--y:70%">Lin et coton respirant</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="collection" id="collection">
+  <div class="conteneur">
+    <div class="collection-tete">
+      <div>
+        <p class="surtitre">La boutique</p>
+        <h2 data-anime="lignes">Six pièces, pas soixante.</h2>
+        <p>Quatre pour elle, deux pour lui. Toutes en petite série.</p>
+      </div>
+      <div class="filtres" role="group" aria-label="Filtrer les pièces">
+        <button type="button" class="filtre" data-filtre="tout" aria-pressed="true">Tout</button>
+        <button type="button" class="filtre" data-filtre="elle" aria-pressed="false">Pour elle</button>
+        <button type="button" class="filtre" data-filtre="lui" aria-pressed="false">Pour lui</button>
+      </div>
+    </div>
+    <div class="grille-pieces" data-anime="cascade" data-grille>
+      <article class="carte-piece" data-piece="sabrina" data-genre="elle" data-prix-valeur="70" style="--i:0">
+  <a class="carte-lien" href="/boutique#sabrina" data-libelle="Boutique" aria-label="Sabrina, Robe, 70 €">
+    <figure class="media carte-photo" style="--cadrage:47% 48%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/sabrina-face-1320.webp" srcset="/assets/images/sabrina-face-480.webp 480w, /assets/images/sabrina-face-960.webp 960w, /assets/images/sabrina-face-1320.webp 1320w" sizes="(max-width: 760px) 50vw, 30vw" alt="Sabrina, robe blanche en broderie anglaise, col marin et manches bouffantes" width="1320" height="1980" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </a>
+  <span class="etiquette" data-effet="etiquettes" aria-hidden="true"><span class="etiquette-fil"></span><span class="etiquette-carton" data-prix><span class="etiquette-oeillet"></span>70 €</span></span>
+  <div class="carte-texte">
+    <h3>Sabrina</h3>
+    <p class="carte-type">Robe · Pour elle · <span class="carte-nouveau">Nouveau</span></p>
+    <button type="button" class="bouton bouton--petit" data-ajout="sabrina">Ajouter au panier</button>
+  </div>
+</article><article class="carte-piece" data-piece="naida" data-genre="elle" data-prix-valeur="85" style="--i:1">
+  <a class="carte-lien" href="/boutique#naida" data-libelle="Boutique" aria-label="Naïda, Ensemble top et pantalon, 85 €">
+    <figure class="media carte-photo" style="--cadrage:49% 50%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/naida-face-960.webp" srcset="/assets/images/naida-face-480.webp 480w, /assets/images/naida-face-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Naïda, ensemble rayé bleu ciel, top une épaule et pantalon large" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </a>
+  <span class="etiquette" data-effet="etiquettes" aria-hidden="true"><span class="etiquette-fil"></span><span class="etiquette-carton" data-prix><span class="etiquette-oeillet"></span>85 €</span></span>
+  <div class="carte-texte">
+    <h3>Naïda</h3>
+    <p class="carte-type">Ensemble top et pantalon · Pour elle · <span class="carte-nouveau">Nouveau</span></p>
+    <button type="button" class="bouton bouton--petit" data-ajout="naida">Ajouter au panier</button>
+  </div>
+</article><article class="carte-piece" data-piece="eliann" data-genre="elle" data-prix-valeur="55" style="--i:2">
+  <a class="carte-lien" href="/boutique#eliann" data-libelle="Boutique" aria-label="Éliann, Jupe mi-longue, 55 €">
+    <figure class="media carte-photo" style="--cadrage:51% 47%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/eliann-face-960.webp" srcset="/assets/images/eliann-face-480.webp 480w, /assets/images/eliann-face-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="Éliann, jupe grise mi-longue à volants superposés" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </a>
+  <span class="etiquette" data-effet="etiquettes" aria-hidden="true"><span class="etiquette-fil"></span><span class="etiquette-carton" data-prix><span class="etiquette-oeillet"></span>55 €</span></span>
+  <div class="carte-texte">
+    <h3>Éliann</h3>
+    <p class="carte-type">Jupe mi-longue · Pour elle · <span class="carte-nouveau">Nouveau</span></p>
+    <button type="button" class="bouton bouton--petit" data-ajout="eliann">Ajouter au panier</button>
+  </div>
+</article><article class="carte-piece" data-piece="ciara" data-genre="elle" data-prix-valeur="45" style="--i:3">
+  <a class="carte-lien" href="/boutique#ciara" data-libelle="Boutique" aria-label="Ciara, Jupe courte, 45 €">
+    <figure class="media carte-photo" style="--cadrage:48% 53%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/ciara-face-1320.webp" srcset="/assets/images/ciara-face-480.webp 480w, /assets/images/ciara-face-960.webp 960w, /assets/images/ciara-face-1320.webp 1320w" sizes="(max-width: 760px) 50vw, 30vw" alt="Ciara, jupe courte moutarde à volants, taille haute" width="1320" height="1980" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </a>
+  <span class="etiquette" data-effet="etiquettes" aria-hidden="true"><span class="etiquette-fil"></span><span class="etiquette-carton" data-prix><span class="etiquette-oeillet"></span>45 €</span></span>
+  <div class="carte-texte">
+    <h3>Ciara</h3>
+    <p class="carte-type">Jupe courte · Pour elle · <span class="carte-nouveau">Nouveau</span></p>
+    <button type="button" class="bouton bouton--petit" data-ajout="ciara">Ajouter au panier</button>
+  </div>
+</article><article class="carte-piece" data-piece="cuban" data-genre="lui" data-prix-valeur="120" style="--i:4">
+  <a class="carte-lien" href="/boutique#cuban" data-libelle="Boutique" aria-label="Cuban, Ensemble chemise et pantalon, 120 €">
+    <figure class="media carte-photo" style="--cadrage:48% 28%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/cuban-face-1320.webp" srcset="/assets/images/cuban-face-480.webp 480w, /assets/images/cuban-face-960.webp 960w, /assets/images/cuban-face-1320.webp 1320w" sizes="(max-width: 760px) 50vw, 30vw" alt="Cuban, chemise oversize ouverte et pantalon large crème" width="1320" height="1980" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </a>
+  <span class="etiquette" data-effet="etiquettes" aria-hidden="true"><span class="etiquette-fil"></span><span class="etiquette-carton" data-prix><span class="etiquette-oeillet"></span>120 €</span></span>
+  <div class="carte-texte">
+    <h3>Cuban</h3>
+    <p class="carte-type">Ensemble chemise et pantalon · Pour lui</p>
+    <button type="button" class="bouton bouton--petit" data-ajout="cuban">Ajouter au panier</button>
+  </div>
+</article><article class="carte-piece" data-piece="e-quality" data-genre="lui" data-prix-valeur="60" style="--i:5">
+  <a class="carte-lien" href="/boutique#e-quality" data-libelle="Boutique" aria-label="E-quality, T-shirt oversize, 60 €">
+    <figure class="media carte-photo" style="--cadrage:47% 34%;aspect-ratio:2 / 3">
+  <picture>
+    <img src="/assets/images/equality-creme-960.webp" srcset="/assets/images/equality-creme-480.webp 480w, /assets/images/equality-creme-960.webp 960w" sizes="(max-width: 760px) 50vw, 30vw" alt="E-quality, T-shirt oversize crème" width="960" height="1440" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </a>
+  <span class="etiquette" data-effet="etiquettes" aria-hidden="true"><span class="etiquette-fil"></span><span class="etiquette-carton" data-prix><span class="etiquette-oeillet"></span>60 €</span></span>
+  <div class="carte-texte">
+    <h3>E-quality</h3>
+    <p class="carte-type">T-shirt oversize · Pour lui</p>
+    <button type="button" class="bouton bouton--petit" data-ajout="e-quality">Ajouter au panier</button>
+  </div>
+</article>
+    </div>
+    <p class="collection-pied"><a href="/boutique" class="bouton bouton--contour" data-libelle="Boutique">Toute la boutique</a></p>
+  </div>
+</section>
+<section class="dehors" id="dehors">
+  <div class="conteneur dehors-tete">
+    <p class="surtitre">Dehors</p>
+    <h2 data-anime="lignes">Portées en ville, et loin d&#39;elle.</h2>
+    <p>Des portes cochères aux herbes hautes : les pièces Sliim prennent l&#39;air.</p>
+  </div>
+  <div class="dehors-rangee" data-effet="tirages">
+    <div class="tirage" style="--i:0"><figure class="media " style="--cadrage:49% 41%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-ciara-champ-900.webp" srcset="/assets/images/dehors-ciara-champ-480.webp 480w, /assets/images/dehors-ciara-champ-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="Ciara dans un champ d&#39;herbes sèches, ciel bleu" width="900" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="tirage" style="--i:1"><figure class="media " style="--cadrage:48% 55%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/dehors-noir-porte-900.webp" srcset="/assets/images/dehors-noir-porte-480.webp 480w, /assets/images/dehors-noir-porte-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="T-shirt noir devant une porte en bois" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="tirage" style="--i:2"><figure class="media " style="--cadrage:45% 39%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-cuban-champ-900.webp" srcset="/assets/images/dehors-cuban-champ-480.webp 480w, /assets/images/dehors-cuban-champ-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="Cuban dans les herbes hautes au soleil" width="900" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="tirage" style="--i:3"><figure class="media " style="--cadrage:47% 39%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-sabrina-portrait-900.webp" srcset="/assets/images/dehors-sabrina-portrait-480.webp 480w, /assets/images/dehors-sabrina-portrait-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="Sabrina en portrait, broderie anglaise" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="tirage" style="--i:4"><figure class="media " style="--cadrage:48% 66%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/dehors-ciara-porte-900.webp" srcset="/assets/images/dehors-ciara-porte-480.webp 480w, /assets/images/dehors-ciara-porte-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="Ciara devant une porte cochère verte" width="900" height="1600" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="tirage" style="--i:5"><figure class="media " style="--cadrage:47% 37%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-cuban-ponton-900.webp" srcset="/assets/images/dehors-cuban-ponton-480.webp 480w, /assets/images/dehors-cuban-ponton-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="Cuban assis sur un ponton au bord de l&#39;eau" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="tirage" style="--i:6"><figure class="media " style="--cadrage:48% 46%;aspect-ratio:3 / 4">
+  <picture>
+    <img src="/assets/images/dehors-dos-logo-900.webp" srcset="/assets/images/dehors-dos-logo-480.webp 480w, /assets/images/dehors-dos-logo-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="Dos d&#39;un T-shirt crème brodé du logo" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div><div class="tirage" style="--i:7"><figure class="media " style="--cadrage:29% 44%;aspect-ratio:4 / 5">
+  <picture>
+    <img src="/assets/images/dehors-eliann-drap-900.webp" srcset="/assets/images/dehors-eliann-drap-480.webp 480w, /assets/images/dehors-eliann-drap-900.webp 900w" sizes="(max-width: 760px) 60vw, 22vw" alt="Éliann allongée sur un drap blanc" width="900" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+  </div>
+</section>
+<section class="encart-retouche" id="retouche">
+  <div class="encart-media">
+    <figure class="media " data-grok style="--cadrage:63% 43%;aspect-ratio:16 / 10;--cadrage-mobile:41% 67%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/grok/retouche-mobile-640.webp 640w, /assets/images/grok/retouche-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 55vw">
+    <img src="/assets/images/grok/retouche-1280.webp" srcset="/assets/images/grok/retouche-640.webp 640w, /assets/images/grok/retouche-1280.webp 1280w, /assets/images/grok/retouche-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 55vw" alt="Ourlet épinglé, trait de craie et mètre ruban sur la table de retouche" width="1280" height="720" loading="lazy" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+  </div>
+  <div class="encart-texte">
+    <p class="surtitre">Retouches à Lille</p>
+    <h2 data-anime="lignes">Le vêtement que vous aimez, à votre mesure.</h2>
+    <div class="coupe" aria-hidden="true"><span class="coupe-ligne"></span><svg class="coupe-ciseaux" data-effet="ciseaux" viewBox="0 0 64 40"><g class="lame lame-haut"><path d="M30 20 L62 12 L62 16 Z"/><circle cx="14" cy="10" r="8"/></g><g class="lame lame-bas"><path d="M30 20 L62 28 L62 24 Z"/><circle cx="14" cy="30" r="8"/></g></svg></div>
+    <p>Ourlet, taille, longueur : une retouche d&#39;une heure, au prix selon le travail. Vous décrivez, Sliim vous répond par e-mail.</p>
+    <p class="encart-info"><strong>1 h · prix selon la retouche</strong></p>
+    <p><a href="/retouches" class="bouton" data-libelle="Retouches">Demander une retouche</a></p>
+  </div>
+</section>
+<section class="appel" id="suivre">
+  <div class="conteneur appel-grille">
+    <svg class="lacet" viewBox="0 0 120 300" aria-hidden="true">
+      <circle class="oeillet" cx="30" cy="40" r="13"/><circle class="oeillet" cx="90" cy="40" r="13"/><circle class="oeillet" cx="30" cy="95" r="13"/><circle class="oeillet" cx="90" cy="95" r="13"/><circle class="oeillet" cx="30" cy="150" r="13"/><circle class="oeillet" cx="90" cy="150" r="13"/><circle class="oeillet" cx="30" cy="205" r="13"/><circle class="oeillet" cx="90" cy="205" r="13"/><circle class="oeillet" cx="30" cy="260" r="13"/><circle class="oeillet" cx="90" cy="260" r="13"/>
+      <path class="lacet-trait" data-effet="lacet" pathLength="100" d="M30 40 L90 95 L30 150 L90 205 L30 260 M90 40 L30 95 L90 150 L30 205 L90 260"/>
+    </svg>
+    <div>
+      <p class="surtitre">Suivre Sliim</p>
+      <h2 data-anime="lignes">Les prochaines pièces arrivent par petites séries.</h2>
+      <p>Suivez-les sur Instagram ou recevez la lettre : pas plus d&#39;une par collection.</p>
+      <p class="appel-actions"><a class="bouton" href="https://www.instagram.com/sliimstudio/" target="_blank" rel="noopener">Instagram @sliimstudio</a><a class="bouton bouton--contour" href="https://www.instagram.com/sliimvenom/" target="_blank" rel="noopener">Instagram @sliimvenom</a></p>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="conteneur pied-haut">
+    <img class="pied-logo" src="/assets/images/logo-ecru.png" alt="Sliim" width="360" height="188" loading="lazy">
+    <form class="pied-lettre" data-formulaire novalidate>
+      <p class="pied-titre">La lettre de Sliim</p>
+      <p>Les nouvelles pièces, avant tout le monde. Pas plus d&#39;une lettre par collection.</p>
+      <div class="pied-champ"><label for="lettre-email" class="visuellement-cache">Votre e-mail</label><input id="lettre-email" name="email" type="email" required autocomplete="email" placeholder="Votre e-mail"><button class="bouton" type="submit">S&#39;inscrire</button></div>
+      <p class="pied-note" data-message-envoi aria-live="polite"></p>
+    </form>
+  </div>
+  <div class="conteneur pied-grille">
+    <nav aria-label="Le site">
+      <p class="pied-titre">Le site</p>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/boutique" data-libelle="Boutique">Boutique</a></li><li><a href="/atelier" data-libelle="L&#39;atelier">L&#39;atelier</a></li><li><a href="/retouches" data-libelle="Retouches">Retouches</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Écrire</p>
+      <p><a href="mailto:contact@sliimstudio.com">contact@sliimstudio.com</a><br>Lille</p>
+    </div>
+    <div>
+      <p class="pied-titre">Suivre Sliim</p>
+      <ul><li><a href="https://www.instagram.com/sliimstudio/" target="_blank" rel="noopener">Instagram @sliimstudio</a></li><li><a href="https://www.instagram.com/sliimvenom/" target="_blank" rel="noopener">Instagram @sliimvenom</a></li><li><a href="#haut" data-sans-transition>Retour en haut</a></li></ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales et politique de confidentialité : à compléter</p><p>Maquette réalisée à partir du site actuel de Sliim Studio. © Sliim</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="/boutique" data-libelle="Boutique">Boutique</a>
+  <button type="button" class="bouton" data-panier-ouvrir aria-controls="panier" aria-expanded="false">Panier <span class="panier-compte" data-panier-compte>0</span></button>
+</div>
+<div class="panier" id="panier" data-panier data-recouvrement role="dialog" aria-modal="true" aria-labelledby="panier-titre" hidden>
+  <div class="panier-fond" data-panier-fermer></div>
+  <div class="panier-volet">
+    <div class="panier-tete"><h2 id="panier-titre">Panier</h2><button type="button" class="panier-x" data-panier-fermer>Fermer</button></div>
+    <ul class="panier-liste" data-panier-liste></ul>
+    <p class="panier-vide" data-panier-vide>Votre panier est vide. Six pièces vous attendent dans la boutique.</p>
+    <div class="panier-pied">
+      <p class="panier-total"><span>Total</span> <strong data-panier-total>0 €</strong></p>
+      <button type="button" class="bouton" data-panier-commander>Commander</button>
+      <p class="panier-note" data-panier-message aria-live="polite">Maquette : le paiement est simulé, aucune commande n&#39;est envoyée.</p>
+    </div>
+  </div>
+</div>
+<p class="visuellement-cache" aria-live="polite" data-panier-annonce></p>
+<script type="application/json" id="donnees-pieces">[{"id":"sabrina","nom":"Sabrina","type":"Robe","prix":70,"image":"/assets/images/sabrina-face-480.webp"},{"id":"naida","nom":"Naïda","type":"Ensemble top et pantalon","prix":85,"image":"/assets/images/naida-face-480.webp"},{"id":"eliann","nom":"Éliann","type":"Jupe mi-longue","prix":55,"image":"/assets/images/eliann-face-480.webp"},{"id":"ciara","nom":"Ciara","type":"Jupe courte","prix":45,"image":"/assets/images/ciara-face-480.webp"},{"id":"cuban","nom":"Cuban","type":"Ensemble chemise et pantalon","prix":120,"image":"/assets/images/cuban-face-480.webp"},{"id":"e-quality","nom":"E-quality","type":"T-shirt oversize","prix":60,"image":"/assets/images/equality-creme-480.webp"}]</script>
+<script type="application/json" id="textes-panier">{"retirer":"Retirer","ajoute":"ajouté au panier","merci":"Merci ! Dans le vrai site, le paiement s'ouvrirait ici. Votre panier a été vidé.","simule":"Maquette : le paiement est simulé, aucune commande n'est envoyée.","taille":"Taille"}</script>
+</body>
+</html>
