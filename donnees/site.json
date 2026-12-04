@@ -2,14 +2,47 @@
   "nom": "Sliim Studio",
   "adresse": "https://sliimstudio-maquette.vercel.app",
   "siteActuel": "www.sliimstudio.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "boutique", "atelier", "retouches", "contact"],
-  "actionEntete": { "page": "boutique" },
-  "couleurs": { "fond": "#EFE9E1", "texte": "#1A1714", "voile": "#1A1714", "ouverture": "#1A1714", "menu": "#EFE9E1", "theme": "#EFE9E1" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "boutique",
+    "atelier",
+    "retouches",
+    "contact"
+  ],
+  "actionEntete": {
+    "page": "boutique"
+  },
+  "couleurs": {
+    "fond": "#EFE9E1",
+    "texte": "#1A1714",
+    "voile": "#1A1714",
+    "ouverture": "#1A1714",
+    "menu": "#EFE9E1",
+    "theme": "#EFE9E1"
+  },
   "formeVoile": "rideau",
-  "contact": { "email": "contact@sliimstudio.com", "ville": "Lille", "instagram": [ { "nom": "@sliimstudio", "url": "https://www.instagram.com/sliimstudio/" }, { "nom": "@sliimvenom", "url": "https://www.instagram.com/sliimvenom/" } ] },
-  "polices": ["/assets/fonts/bricolage-800.woff2", "/assets/fonts/dmsans-400.woff2"],
+  "contact": {
+    "email": "contact@sliimstudio.com",
+    "ville": "Lille",
+    "instagram": [
+      {
+        "nom": "@sliimstudio",
+        "url": "https://www.instagram.com/sliimstudio/"
+      },
+      {
+        "nom": "@sliimvenom",
+        "url": "https://www.instagram.com/sliimvenom/"
+      }
+    ]
+  },
+  "polices": [
+    "/assets/fonts/bricolage-800.woff2",
+    "/assets/fonts/dmsans-400.woff2"
+  ],
   "imagePartage": "ouv-cuban-1320.webp",
   "curseur": false
 }

@@ -82,11 +82,14 @@ export default (c) => {
 <section class="manifeste" id="manifeste">
   <div class="manifeste-texte conteneur">
     <p class="surtitre">${c.t('accueil.manifesteSurtitre')}</p>
-    <p class="manifeste-citation">${c.t('accueil.manifesteCitation')}<svg class="manifeste-points" data-effet="surpiqure" viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 H596" pathLength="100"/></svg></p>
+    <p class="manifeste-citation"><span>${c.t('accueil.manifesteCitation1')}</span> <span>${c.t('accueil.manifesteCitation2')}</span><svg class="manifeste-points" data-effet="surpiqure" viewBox="0 0 600 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 H596" pathLength="100"/></svg></p>
     <p class="manifeste-corps" data-anime="mots">${c.t('accueil.manifeste')}</p>
     <p>${c.lien('atelier', { classe: 'lien-fleche', texte: c.t('accueil.manifesteLien') })}</p>
   </div>
-  ${img(c, 'naida-mouvement', { classe: 'manifeste-photo', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+  <div class="manifeste-bande">
+    ${img(c, 'naida-mouvement', { classe: 'manifeste-photo', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
+    <a class="manifeste-etiquette" href="${c.url('boutique', 'naida')}" data-libelle="${c.libelle('boutique')}"><span class="etiquette-oeillet" aria-hidden="true"></span><span>Naïda</span> <strong data-prix>85 €</strong></a>
+  </div>
 </section>
 
 <section class="moment" id="piece-par-piece" data-moment data-scene data-entete-cache>
@@ -110,6 +113,7 @@ export default (c) => {
     <div class="moment-table" aria-hidden="true">
       <div class="moment-planche">
         ${ETAPES.map((k, i) => html`<div class="moment-photo" data-photo="${i}"${i === 0 ? brut(' data-effet="patron"') : ''}>${img(c, PHOTO[k], { ratio: '2 / 3', alt: '', sizes: '(max-width: 760px) 80vw, 36vw' })}</div>`)}
+        <span class="moment-indice">${c.t('accueil.momentIndice')}<span aria-hidden="true">↓</span></span>
         <svg class="moment-patron" viewBox="0 0 600 800" aria-hidden="true">
           ${ETAPES.map((k, i) => html`<g class="patron" data-patron="${i}">${PATRONS[k].map((pc, j) => { const s = disperse(i + 1, j); return html`<g class="piece-patron" data-dx="${s.dx}" data-dy="${s.dy}" data-r="${s.r}"><path class="piece-fond" d="${pc.d}"/><path class="piece-couture" d="${pc.d}"/></g>`; })}</g>`)}
         </svg>
@@ -146,8 +150,8 @@ export default (c) => {
     <h2 data-anime="lignes">${c.t('accueil.dehorsTitre')}</h2>
     <p>${c.t('accueil.dehorsTexte')}</p>
   </div>
-  <div class="dehors-rangee" data-effet="tirages">
-    ${['dehors-ciara-champ', 'dehors-noir-porte', 'dehors-cuban-champ', 'dehors-sabrina-portrait', 'dehors-ciara-porte', 'dehors-cuban-ponton', 'dehors-dos-logo', 'dehors-eliann-drap'].map((n, i) => html`<div class="tirage" style="--i:${i}">${img(c, n, { ratio: i % 3 === 1 ? '4 / 5' : '3 / 4', sizes: '(max-width: 760px) 60vw, 22vw' })}</div>`)}
+  <div class="dehors-rangee" data-effet="tirages" data-galerie>
+    ${[['dehors-ciara-champ', 'ciara'], ['dehors-creme-mur', 'e-quality'], ['dehors-cuban-champ', 'cuban'], ['dehors-sabrina-portrait', 'sabrina'], ['dehors-ciara-porte', 'ciara'], ['dehors-cuban-ponton', 'cuban'], ['dehors-dos-logo', 'e-quality'], ['dehors-eliann-drap', 'eliann']].map(([n, id], i) => { const p = P(id); return html`<figure class="tirage" style="--i:${i}">${img(c, n, { ratio: i % 3 === 1 ? '4 / 5' : '3 / 4', sizes: '(max-width: 760px) 60vw, 22vw' })}<figcaption class="tirage-legende">${p.nom} <span>${prix(p.prix)}</span></figcaption></figure>`; })}
   </div>
 </section>
 

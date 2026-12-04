@@ -33,11 +33,12 @@ export default (c) => {
 
 <section class="matieres kraft" id="matieres">
   <div class="conteneur matieres-grille">
+    ${img(c, 'grok/tissus', { ratio: '4 / 5', sizes: '(max-width: 760px) 100vw, 40vw', classe: 'matieres-photo', attrs: 'data-anime="rideau"' })}
+    <div class="matieres-droite">
     <div class="matieres-tete">
       <p class="surtitre">${c.t('atelier.matieresSurtitre')}</p>
       <h2 data-anime="lignes">${c.t('atelier.matieresTitre')}</h2>
       <p>${c.t('atelier.matieresTexte')}</p>
-      ${img(c, 'grok/tissus', { ratio: '4 / 5', sizes: '(max-width: 760px) 100vw, 34vw', classe: 'matieres-photo', attrs: 'data-anime="rideau"' })}
     </div>
     <ul class="echantillons">
       ${pieces.map((p, i) => html`<li class="echantillon" style="--i:${i};--teinte:${TEINTES[p.id]}">
@@ -45,6 +46,7 @@ export default (c) => {
         <div><h3>${p.nom}</h3><p>${p.matiere}</p></div>
       </li>`)}
     </ul>
+    </div>
   </div>
 </section>
 

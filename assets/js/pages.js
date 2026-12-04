@@ -3,7 +3,7 @@
    L'atelier : l'aiguille qui coud les trois valeurs, les échantillons coupés aux ciseaux cranteurs, la bobine qui se dévide.
    Retouches : le mètre ruban qui se déroule, la couture qui relie les étapes, la demande en trois étapes.
    Contact : le cachet qui se pose sur la carte postale, le bouton qui se coud. 404 : le bouton qui saute. */
-import { suivre, lacher } from './socle/index.js?v=1';
+import { suivre, lacher } from './socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -193,7 +193,10 @@ function retouches(o) {
     if (d.get('nom') || d.get('email')) l.push([d.get('nom'), d.get('email')].filter(Boolean).join(' · '));
     recap.textContent = l.filter(Boolean).join('\n') || recap.dataset.vide;
   };
-  f.addEventListener('input', majRecap); f.addEventListener('change', majRecap);
+  /* L'étiquette du récapitulatif se balance à chaque choix. */
+  const carte = $('.recap-carte');
+  const balancer = () => { if (carte) gsap.fromTo(carte, { rotation: 2.5 }, { rotation: 0, duration: 1.1, ease: 'elastic.out(1, .35)', transformOrigin: '50% 0' }); };
+  f.addEventListener('input', majRecap); f.addEventListener('change', () => { majRecap(); balancer(); });
   $$('[data-d-suivant]', f).forEach((b) => b.addEventListener('click', () => { if (valide(etapes[n - 1])) aller(n + 1); }));
   $$('[data-d-precedent]', f).forEach((b) => b.addEventListener('click', () => aller(n - 1)));
   /* Choix déjà fait depuis l'adresse (?vetement=Robe). */

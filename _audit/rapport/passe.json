@@ -1,13 +1,16 @@
 {
- "id": "20261204-130002-complet",
- "date": "2026-12-04T13:20:01.284Z",
+ "id": "20261204-142358-complet-cible-partiel",
+ "date": "2026-12-04T14:29:11.201Z",
  "niveau": "complet",
- "pages": "toutes",
- "etapes": "toutes",
- "version": "1",
+ "pages": "/,/404,/atelier,/boutique,/contact,/retouches",
+ "etapes": [
+  "fichiers",
+  "mesures"
+ ],
+ "version": "2",
  "echecs": 0,
- "aRegarder": 7,
- "nonLances": 1,
+ "aRegarder": 5,
+ "nonLances": 0,
  "manquants": 0,
  "statut": "complet"
 }

@@ -2,8 +2,8 @@
    les mesures et la bibliothèque d'effets. Ici : l'intro, le moment « Pièce par pièce », les petites animations
    tirées de la couture (chaque élément animé porte data-effet="nom-du-plan"), le panier simulé, les filtres,
    la fiche de la boutique et la demande de retouche en étapes. */
-import { demarrer, boucle, etat, versObjet, suivre, lacher, quand } from './socle/index.js?v=1';
-import { initPages } from './pages.js?v=1';
+import { demarrer, boucle, etat, versObjet, suivre, lacher, quand } from './socle/index.js?v=2';
+import { initPages } from './pages.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -113,7 +113,7 @@ function initPanier() {
     const b = e.target.closest('[data-ajout]');
     if (!b) return;
     const fiche = b.closest('[data-fiche]');
-    const taille = fiche ? (($('input[name="taille"]:checked', fiche) || {}).value || null) : null;
+    const taille = fiche ? (($('input[name^="taille"]:checked', fiche) || {}).value || null) : null;
     ajouter(b.dataset.ajout, taille, b.closest('[data-piece], .moment-collant, [data-fiche]') && (b.closest('[data-fiche]') || b.closest('[data-piece]') || $('.moment-photo.courante')));
   });
   window.addEventListener('storage', (e) => { if (e.key === CLE) rendrePanier(); });
@@ -153,6 +153,7 @@ function initMoment() {
       onglets.forEach((e, i) => e.classList.toggle('actif', i <= n));
       photos.forEach((e, i) => e.classList.toggle('courante', i === n));
     }
+    sec.classList.toggle('indice-cache', self.progress > 0.02);
     const r = t - n, montrer = r >= 0.6 && (n === 2 || r < 0.88);
     const cle = `${n}-${montrer}`;
     if (cle !== etiq) {
@@ -177,10 +178,32 @@ function initMoment() {
   etapes[0].classList.add('actif'); onglets[0].classList.add('actif');
 }
 
+/* Deuxième pose au survol d'une carte : l'image se crée au premier survol (jamais de balise img vide). */
+function initPoses() {
+  if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
+  $$('.carte-lien[data-autre]').forEach((a) => {
+    const creer = () => {
+      if (a.querySelector('.carte-autre')) return;
+      const im = document.createElement('img');
+      im.className = 'carte-autre'; im.alt = ''; im.decoding = 'async';
+      im.srcset = `${a.dataset.autre} 480w, ${a.dataset.autreGrand} 960w`; im.sizes = '30vw'; im.src = a.dataset.autreGrand;
+      im.onload = () => im.classList.add('prete');
+      a.querySelector('.media').appendChild(im);
+    };
+    a.addEventListener('mouseenter', creer, { once: true });
+    a.addEventListener('focus', creer, { once: true });
+  });
+}
+
 /* ---------- Petites animations tirées de la couture. ---------- */
 function initPetites() {
   if (!gsap) return;
   const r = retour();
+  /* Profondeur de l'ouverture : la petite photo monte plus vite que la grande quand on quitte le premier écran. */
+  if (window.ScrollTrigger && $('.ouv')) {
+    gsap.to('.ouv-piece--petite', { y: -90, ease: 'none', scrollTrigger: { trigger: '.ouv', start: 'top top', end: 'bottom top', scrub: 0.5 } });
+    gsap.to('.ouv-piece--grande', { y: 40, ease: 'none', scrollTrigger: { trigger: '.ouv', start: 'top top', end: 'bottom top', scrub: 0.5 } });
+  }
   /* Ciara pend à son épingle et se balance doucement (boucle arrêtée hors écran). */
   const pend = $('[data-effet="balancier"]');
   if (pend) boucle(pend, (dt, t) => { pend.style.rotate = `${(Math.sin(t * 1.1) * 1.8).toFixed(2)}deg`; });
@@ -242,6 +265,7 @@ demarrer({
   preparer() {
     initPanier();
     initFiltresAccueil();
+    initPoses();
     initMoment();
     initPetites();
     initPages({ ajouter, auEcran, retour });

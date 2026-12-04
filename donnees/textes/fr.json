@@ -86,8 +86,7 @@
     "action2": "Demander une retouche",
     "info": "6 pièces · de 45 à 120 € · retouches à Lille",
     "manifesteSurtitre": "$liim, l'art de ralentir",
-    "manifeste": "Pas de surproduction, pas de mode jetable. Des vêtements porteurs de sens plutôt que de tendance, dans le respect des personnes, des gestes et du temps.",
-    "manifesteCitation": "On fait moins, mais mieux.",
+    "manifeste": "Des vêtements porteurs de sens plutôt que de tendance, faits dans le respect des personnes, des gestes et du temps.",
     "manifesteLien": "Découvrir l'atelier",
     "momentSurtitre": "Pièce par pièce",
     "momentTitre": "Du patron à la pièce portée.",
@@ -110,7 +109,12 @@
     "retoucheInfo": "1 h · prix selon la retouche",
     "appelSurtitre": "Suivre Sliim",
     "appelTitre": "Les prochaines pièces arrivent par petites séries.",
-    "appelTexte": "Suivez-les sur Instagram ou recevez la lettre : pas plus d'une par collection."
+    "appelTexte": "Suivez-les sur Instagram ou recevez la lettre : pas plus d'une par collection.",
+    "momentIndice": "Faites défiler : le patron se monte",
+    "ajouterCourt": "Ajouter",
+    "ajouterAria": "Ajouter {nom} au panier",
+    "manifesteCitation1": "Pas de surproduction.",
+    "manifesteCitation2": "Pas de mode jetable."
   },
   "boutique": {
     "surtitre": "La boutique",

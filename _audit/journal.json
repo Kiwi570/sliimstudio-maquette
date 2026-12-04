@@ -121,6 +121,66 @@
       },
       "effetsRetires": [],
       "notes": "Moment construit en 11 min, aperçu validé du premier coup. Images Grok reçues pendant la construction. Note wouhaou : pas encore vue par l’utilisateur à la livraison (à redemander). v1 validée par l’utilisateur le 4 décembre 2026."
+    },
+    {
+      "version": 2,
+      "skill": "v11.2.2",
+      "perimetre": [
+        "accueil",
+        "boutique",
+        "atelier",
+        "retouches",
+        "contact"
+      ],
+      "etapes": [
+        {
+          "etape": "audit de l’expérience (captures et films, ordinateur et téléphone)",
+          "budget": 15,
+          "debut": "2026-12-04T14:57:00+01:00",
+          "fin": "2026-12-04T15:00:32+01:00"
+        },
+        {
+          "etape": "corrections et améliorations",
+          "budget": 40,
+          "debut": "2026-12-04T15:00:32+01:00",
+          "fin": "2026-12-04T15:03:59+01:00"
+        },
+        {
+          "etape": "audit, regard neuf et corrections",
+          "budget": 30,
+          "debut": "2026-12-04T15:03:59+01:00",
+          "fin": "2026-12-04T15:33:09+01:00"
+        },
+        {
+          "etape": "livraison",
+          "budget": 5,
+          "debut": "2026-12-04T15:33:09+01:00",
+          "fin": "2026-12-04T15:33:09+01:00"
+        }
+      ],
+      "attentes": [],
+      "allersRetours": 0,
+      "modules": [],
+      "moment": {
+        "famille": "le geste (recomposition)",
+        "phrase": "Le visiteur voit les pièces du patron en papier kraft se rassembler au défilement puis devenir Sabrina, Ciara et Cuban portées. Il comprend comment une pièce Sliim est construite (col marin et manches bouffantes en coton brodé, volants asymétriques et ceinture tressée, poche au logo et pantalon à cordon). Il peut ensuite l’ajouter au panier (70, 45, 120 €).",
+        "forme": "scène épinglée",
+        "minutes": 11
+      },
+      "wouhaou": null,
+      "audit": {
+        "niveau": "complet puis relance ciblée des mesures (13 tailles)",
+        "echecsPremierPassage": 52,
+        "passes": 2,
+        "minutesDePasses": 30,
+        "relances": 1,
+        "corrections": [
+          "zones tactiles du pied de page remises à 44 px sur téléphone",
+          "légendes des tirages déclarées en galerie horizontale"
+        ]
+      },
+      "effetsRetires": [],
+      "notes": "v2 demandée par l’utilisateur : audit complet de l’expérience et ajustements pour une version optimale."
     }
   ]
 }

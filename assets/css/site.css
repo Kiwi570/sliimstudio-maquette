@@ -106,11 +106,17 @@ section { position: relative; }
 .manifeste { padding-top: clamp(64px, 10vw, 140px); }
 .manifeste-texte { max-width: 980px; }
 .manifeste-citation { position: relative; width: fit-content; font-family: var(--police-titres); font-weight: 800; font-size: clamp(2.3rem, 1.2rem + 5vw, 5.6rem); line-height: 1.04; letter-spacing: -.035em; margin: 0 0 .5em; padding-top: .08em; }
+.manifeste-citation > span { display: block; }
 .manifeste-points { position: absolute; left: 0; bottom: -.12em; width: 100%; height: .2em; overflow: visible; }
 .manifeste-points path { fill: none; stroke: var(--moutarde); stroke-width: 6; stroke-dasharray: 2.4 1.8; vector-effect: non-scaling-stroke; }
 .manifeste-corps { font-size: clamp(1.1rem, 1rem + .5vw, 1.45rem); max-width: 34em; color: var(--texte-doux); }
-.manifeste-photo { margin-top: clamp(36px, 6vw, 80px); height: clamp(280px, 52vw, 720px); }
-@media (max-width: 760px) { .manifeste-photo { height: 70svh; } }
+.manifeste-bande { position: relative; margin-top: clamp(36px, 6vw, 80px); }
+.manifeste-photo { height: clamp(260px, 40vw, 600px); }
+.manifeste-etiquette { position: absolute; left: var(--gouttiere); bottom: clamp(16px, 3vw, 36px); display: inline-flex; align-items: center; gap: .5em; min-height: 48px; padding: 16px 16px 10px; background: var(--kraft); color: var(--encre); text-decoration: none; font-weight: 600; clip-path: polygon(14% 0, 86% 0, 100% 18%, 100% 100%, 0 100%, 0 18%); box-shadow: 0 10px 24px rgba(26, 23, 20, .25); }
+.manifeste-etiquette .etiquette-oeillet { top: 5px; }
+.manifeste-etiquette strong { font-family: var(--police-titres); font-weight: 800; font-variant-numeric: tabular-nums; }
+.manifeste-etiquette:hover span:not(.etiquette-oeillet) { text-decoration: underline; text-decoration-style: dashed; text-underline-offset: .25em; }
+@media (max-width: 760px) { .manifeste-photo { height: 44svh; } }
 
 /* 3. Le moment « Pièce par pièce » : table de coupe collante, le patron se monte au défilement. */
 .moment { --fond: var(--encre); --texte: var(--ecru); --texte-doux: #CFC6BA; --ligne: #4A433B; background: var(--encre); color: var(--ecru); height: 430svh; }
@@ -134,14 +140,19 @@ section { position: relative; }
 .moment-table { height: 100%; display: grid; place-items: center; min-height: 0; }
 .moment-planche { position: relative; height: min(100%, 940px); aspect-ratio: 3 / 4; max-width: 100%; background: var(--kraft); border-radius: 6px; isolation: isolate; box-shadow: 0 30px 60px rgba(0, 0, 0, .35); }
 .moment-planche::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background-image: linear-gradient(rgba(26, 23, 20, .09) 1px, transparent 1px), linear-gradient(90deg, rgba(26, 23, 20, .09) 1px, transparent 1px); background-size: 5% 3.75%; }
-.moment-photo { position: absolute; inset: 0; display: grid; place-items: center; clip-path: circle(0% at 50% 50%); }
+.moment-photo { position: absolute; inset: 0; z-index: 2; display: grid; place-items: center; clip-path: circle(0% at 50% 50%); }
 .moment-photo .media { height: 100%; aspect-ratio: 2 / 3; background: transparent; }
-.moment-patron { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.moment-patron { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; overflow: visible; }
 .piece-fond { fill: #E9DCC4; stroke: var(--encre); stroke-width: 1.6; }
 .piece-couture { fill: none; stroke: #8A7350; stroke-width: 1.2; stroke-dasharray: 5 4; }
 .patron { opacity: 0; }
-.moment-etiquettes { position: absolute; inset: 0; pointer-events: none; }
-.moment-etiquette { position: absolute; top: var(--y); max-width: 40%; padding: 5px 10px; background: var(--ecru); color: var(--encre); font-size: .82rem; font-weight: 600; line-height: 1.25; border-radius: 3px; box-shadow: 0 4px 12px rgba(0, 0, 0, .18); visibility: hidden; }
+.moment-indice { position: absolute; left: 50%; top: 14px; z-index: 3; transform: translateX(-50%); display: inline-flex; align-items: center; gap: .5em; padding: 6px 14px; border-radius: 99px; background: var(--encre); color: var(--ecru); font-weight: 600; font-size: .9rem; white-space: nowrap; }
+.moment-indice span { display: inline-block; animation: indice-saut 1s ease-in-out 3; }
+@keyframes indice-saut { 50% { transform: translateY(4px); } }
+.moment.indice-cache .moment-indice { visibility: hidden; }
+:is(html.secours, html:not(.js)) .moment-indice { display: none; }
+.moment-etiquettes { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.moment-etiquette { position: absolute; top: var(--y); max-width: 40%; padding: 6px 11px; background: var(--ecru); color: var(--encre); font-size: .9rem; font-weight: 600; line-height: 1.25; border-radius: 3px; box-shadow: 0 4px 12px rgba(0, 0, 0, .18); visibility: hidden; }
 .moment-etiquette::before { content: ''; position: absolute; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--moutarde); }
 .moment-etiquette--g { left: -14px; }
 .moment-etiquette--g::before { right: -5px; }
@@ -183,6 +194,10 @@ section { position: relative; }
 .filtre[aria-pressed="true"] { background: var(--encre); color: var(--ecru); }
 .grille-pieces { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.4vw, 36px) clamp(14px, 2vw, 28px); }
 .carte-piece { position: relative; }
+.carte-lien { position: relative; }
+.carte-badge { position: absolute; top: 10px; left: 10px; z-index: 2; padding: 3px 10px; border-radius: 99px; background: var(--ecru); color: var(--encre); font-weight: 600; font-size: .8rem; pointer-events: none; }
+.carte-autre { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .45s var(--courbe); pointer-events: none; }
+.carte-lien:hover .carte-autre.prete, .carte-lien:focus-visible .carte-autre.prete { opacity: 1; }
 .carte-piece[hidden] { display: none; }
 .carte-lien { display: block; }
 .carte-photo { aspect-ratio: 2 / 3; }
@@ -210,9 +225,11 @@ section { position: relative; }
 .dehors-tete { margin-bottom: clamp(28px, 4vw, 56px); }
 .dehors-tete p:last-child { color: var(--texte-doux); max-width: 34em; }
 .dehors-rangee { display: flex; align-items: flex-start; gap: clamp(14px, 2vw, 30px); padding-inline: var(--gouttiere); width: max-content; }
-.tirage { width: clamp(220px, 22vw, 360px); padding: 10px 10px 34px; background: #F7F3EC; box-shadow: 0 12px 28px rgba(26, 23, 20, .18); rotate: calc((var(--i) - 3.5) * .7deg); }
+.tirage { margin: 0; width: clamp(220px, 22vw, 360px); padding: 10px 10px 6px; background: #F7F3EC; box-shadow: 0 12px 28px rgba(26, 23, 20, .18); rotate: calc((var(--i) - 3.5) * .7deg); }
 .tirage:nth-child(even) { margin-top: 48px; }
 .tirage .media { background: var(--ecru); }
+.tirage-legende { display: flex; justify-content: space-between; gap: 8px; padding: 10px 4px 4px; font-family: var(--police-titres); font-weight: 600; font-size: 1.05rem; color: var(--encre); }
+.tirage-legende span { font-variant-numeric: tabular-nums; }
 :is(html.secours, html:not(.js)) .dehors-rangee { width: auto; overflow-x: auto; padding-bottom: 16px; }
 @media (max-width: 760px) { .tirage { width: 64vw; } }
 
@@ -258,7 +275,15 @@ section { position: relative; }
 .pied-grille li a, .pied-grille p a { display: inline-flex; align-items: center; min-height: 44px; }
 .pied-bas { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; padding-top: 20px; border-top: 1px solid #4A433B; font-size: .9rem; color: #CFC6BA; }
 .pied-bas p { margin: 0; }
-@media (max-width: 760px) { .pied-haut, .pied-grille { grid-template-columns: minmax(0, 1fr); } .pied-lettre { justify-self: stretch; } .pied-champ { flex-wrap: wrap; } .pied-champ .bouton { width: 100%; } }
+@media (max-width: 760px) {
+  .pied-haut { grid-template-columns: minmax(0, 1fr); gap: 20px; padding-bottom: 24px; }
+  .pied-logo { width: 130px; }
+  .pied-grille { grid-template-columns: minmax(0, .75fr) minmax(0, 1.25fr); gap: 4px 16px; padding-block: 20px; }
+  .pied-grille a[href^="mailto:"] { overflow-wrap: normal; font-size: .95rem; }
+  .pied-grille > nav { grid-row: span 2; }
+  .pied-grille li a, .pied-grille p a { min-height: 44px; }
+  .pied-lettre { justify-self: stretch; } .pied-champ { flex-wrap: wrap; } .pied-champ .bouton { width: 100%; }
+}
 [data-barre-fixe] { background: var(--ecru); }
 
 /* Panier en volet. */
@@ -364,7 +389,7 @@ html.fiche-ouverte [data-entete] { transform: none; }
 .a-ouv-carte h1 { font-size: clamp(2.6rem, min(6vw, 11vh), 5.6rem); line-height: 1.02; margin-bottom: .2em; }
 .a-ouv-info { margin: 0; font-weight: 600; padding-top: 10px; border-top: 2px dashed var(--ligne); }
 .a-ouv .mention-ia { z-index: 2; }
-@media (max-width: 760px) { .a-ouv { justify-content: flex-end; } .a-ouv-carte { margin-bottom: 0; } }
+@media (max-width: 760px) { .a-ouv { justify-content: flex-end; } .a-ouv-carte { margin-bottom: 0; padding: 20px; } .a-ouv-carte > p.masque-ecran-bas { display: none; } }
 @media (max-height: 500px) and (min-width: 761px) { .a-ouv-carte { padding: 16px 22px; } .a-ouv-carte h1 { font-size: 2.2rem; } .a-ouv .surtitre { display: none; } }
 .valeurs { padding-block: clamp(70px, 9vw, 130px); }
 .valeurs-fil { position: relative; height: 40px; margin: 10px 0 24px; }
@@ -377,9 +402,11 @@ html.fiche-ouverte [data-entete] { transform: none; }
 .valeurs-liste p { color: var(--texte-doux); }
 @media (max-width: 760px) { .valeurs-liste { grid-template-columns: minmax(0, 1fr); } }
 .matieres { padding-block: clamp(70px, 9vw, 130px); }
-.matieres-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.matieres-grille { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.matieres-tete { margin-bottom: 24px; }
 .matieres-tete p { color: var(--texte-doux); }
-.matieres-photo { margin-top: 24px; max-width: 460px; }
+.matieres-photo { position: sticky; top: calc(var(--entete-h) + 24px); }
+@media (max-width: 900px) { .matieres-photo { position: relative; top: auto; max-width: 520px; } }
 .echantillons { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .echantillon { display: grid; grid-template-columns: 86px minmax(0, 1fr); gap: 14px; align-items: start; padding: 16px; background: var(--ecru); border-radius: 4px; }
 .echantillon h3 { font-size: 1.3rem; margin-bottom: .15em; }

@@ -4,6 +4,8 @@ import { html, brut, img, carte, prix } from '../gabarits/outils.mjs';
 
 export const page = { cle: 'boutique', fichier: 'boutique', imagePartage: 'sabrina-face-960.webp' };
 
+const PORTANT = { sabrina: 'sabrina-pose', naida: 'naida-profil', eliann: 'eliann-sac', ciara: 'ciara-dos', cuban: 'dehors-cuban-canal', 'e-quality': 'equality-dos' };
+
 export default (c) => {
   const pieces = c.donnees.boutique.pieces;
   return html`
@@ -19,7 +21,7 @@ export default (c) => {
     <ul class="portant-liste">
       ${pieces.map((p, i) => html`<li class="cintre" style="--i:${i}" data-effet="${i === 0 ? 'portant' : 'portant-cintre'}">
         <svg class="cintre-crochet" viewBox="0 0 80 40" aria-hidden="true"><path d="M40 2 q8 0 8 7 q0 6 -8 8 L4 36 H76 L40 17"/></svg>
-        <a href="#${p.id}" class="cintre-lien" aria-label="${p.nom}, ${prix(p.prix)}">${img(c, p.images[0], { ratio: '2 / 3', sizes: '(max-width: 760px) 30vw, 12vw', alt: '', priorite: i < 3 })}<span class="cintre-nom">${p.nom}</span></a>
+        <a href="#${p.id}" class="cintre-lien" aria-label="${p.nom}, ${prix(p.prix)}">${img(c, PORTANT[p.id] || p.images[0], { ratio: '2 / 3', sizes: '(max-width: 760px) 30vw, 12vw', alt: '', priorite: i < 3 })}<span class="cintre-nom">${p.nom}</span></a>
       </li>`)}
     </ul>
   </div>
@@ -63,7 +65,7 @@ export default (c) => {
         <p class="fiche-sous">${c.t('boutique.details')}</p>
         <ul class="fiche-details">${p.details.map((d) => html`<li>${d}</li>`)}</ul>
         <fieldset class="fiche-tailles"><legend>${c.t('commun.taille')}</legend>
-          ${c.donnees.boutique.tailles.map((t, k) => html`<label><input type="radio" name="taille" value="${t}"${k === 1 ? brut(' checked') : ''}><span>${t}</span></label>`)}
+          ${c.donnees.boutique.tailles.map((t, k) => html`<label><input type="radio" name="taille-${p.id}" value="${t}"${k === 1 ? brut(' checked') : ''}><span>${t}</span></label>`)}
         </fieldset>
         <p class="fiche-note">${c.t('commun.tailleNote')}</p>
         <button type="button" class="bouton" data-ajout="${p.id}">${c.t('commun.ajouter')} · ${prix(p.prix)}</button>
